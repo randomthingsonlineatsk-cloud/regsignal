@@ -1,6 +1,18 @@
 {
  "digests": [
   {
+   "date": "2026-12-07",
+   "baseline": false,
+   "totals": {
+    "new": 112,
+    "revised": 82,
+    "removed": 4,
+    "failed": 7,
+    "suspect": 3,
+    "documents": 3383
+   }
+  },
+  {
    "date": "2026-11-30",
    "baseline": false,
    "totals": {

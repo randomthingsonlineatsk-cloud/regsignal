@@ -1,0 +1,3271 @@
+{
+ "run_date": "2026-12-07T13:00:30.589Z",
+ "date": "2026-12-07",
+ "baseline": false,
+ "totals": {
+  "new": 112,
+  "revised": 82,
+  "removed": 4,
+  "failed": 7,
+  "suspect": 3,
+  "documents": 3383
+ },
+ "new": [
+  {
+   "id": "anvisa:gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-duas-novas-canetas-de-semaglutida",
+   "authority": "ANVISA",
+   "title": "Anvisa aprova duas novas canetas de semaglutida",
+   "title_en": "",
+   "url": "https://gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-duas-novas-canetas-de-semaglutida",
+   "published": null,
+   "type": "approval",
+   "areas": [],
+   "language": "pt",
+   "source": "ANVISA/noticias"
+  },
+  {
+   "id": "anvisa:gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/regras-para-producao-de-cosmeticos-artesanais-entram-em-vigor-nesta-sexta-4-12",
+   "authority": "ANVISA",
+   "title": "Regras para produção de cosméticos artesanais entram em vigor",
+   "title_en": "",
+   "url": "https://gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/regras-para-producao-de-cosmeticos-artesanais-entram-em-vigor-nesta-sexta-4-12",
+   "published": null,
+   "type": "other",
+   "areas": [
+    "cosmetic"
+   ],
+   "language": "pt",
+   "source": "ANVISA/noticias"
+  },
+  {
+   "id": "anvisa:gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-suspende-lotes-de-dois-antibioticos",
+   "authority": "ANVISA",
+   "title": "Anvisa suspende lotes de dois antibióticos",
+   "title_en": "",
+   "url": "https://gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-suspende-lotes-de-dois-antibioticos",
+   "published": null,
+   "type": "other",
+   "areas": [],
+   "language": "pt",
+   "source": "ANVISA/noticias"
+  },
+  {
+   "id": "anvisa:gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/sobre-apuracao-da-policia-federal",
+   "authority": "ANVISA",
+   "title": "Sobre apuração da Polícia Federal",
+   "title_en": "",
+   "url": "https://gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/sobre-apuracao-da-policia-federal",
+   "published": null,
+   "type": "other",
+   "areas": [],
+   "language": "pt",
+   "source": "ANVISA/noticias"
+  },
+  {
+   "id": "ema:ema.europa.eu/en/news/new-report-provides-first-eu-level-analysis-antimicrobial-use-animal-species",
+   "authority": "EMA",
+   "title": "New report provides first EU-level analysis of antimicrobial use by animal species",
+   "title_en": "",
+   "url": "https://ema.europa.eu/en/news/new-report-provides-first-eu-level-analysis-antimicrobial-use-animal-species",
+   "published": "2026-12-07",
+   "type": "other",
+   "areas": [],
+   "language": "en",
+   "source": "EMA/news"
+  },
+  {
+   "id": "ema:ema.europa.eu/en/news/ema-welcomes-publication-new-eu-pharmaceutical-legislation",
+   "authority": "EMA",
+   "title": "EMA welcomes publication of new EU pharmaceutical legislation",
+   "title_en": "",
+   "url": "https://ema.europa.eu/en/news/ema-welcomes-publication-new-eu-pharmaceutical-legislation",
+   "published": "2026-12-04",
+   "type": "other",
+   "areas": [],
+   "language": "en",
+   "source": "EMA/news"
+  },
+  {
+   "id": "ema:ema.europa.eu/en/news/ema-recommends-first-veterinary-therapeutic-vaccine-eu-wide-authorisation",
+   "authority": "EMA",
+   "title": "EMA recommends first veterinary therapeutic vaccine for EU-wide authorisation",
+   "title_en": "",
+   "url": "https://ema.europa.eu/en/news/ema-recommends-first-veterinary-therapeutic-vaccine-eu-wide-authorisation",
+   "published": "2026-12-04",
+   "type": "approval",
+   "areas": [
+    "vaccine"
+   ],
+   "language": "en",
+   "source": "EMA/news"
+  },
+  {
+   "id": "ema:ema.europa.eu/en/documents/scientific-guideline/draft-guideline-considerations-human-radiolabelled-mass-balance-study-medicinal-product_en.pdf",
+   "authority": "EMA",
+   "title": "Draft guideline on considerations for a human radiolabelled mass balance study of a medicinal product",
+   "title_en": "",
+   "url": "https://ema.europa.eu/en/documents/scientific-guideline/draft-guideline-considerations-human-radiolabelled-mass-balance-study-medicinal-product_en.pdf",
+   "published": "2026-12-02",
+   "type": "draft",
+   "areas": [],
+   "language": "en",
+   "source": "EMA/sciguide"
+  },
+  {
+   "id": "ema:ema.europa.eu/en/medicines/human/EPAR/rezurock",
+   "authority": "EMA",
+   "title": "Human medicines European public assessment report (EPAR): Rezurock, belumosudil, Date of authorisation: 24/03/2026, Revision: 2, Status: Authorised",
+   "title_en": "",
+   "url": "https://ema.europa.eu/en/medicines/human/EPAR/rezurock",
+   "published": "2026-11-30",
+   "type": "approval",
+   "areas": [],
+   "language": "en",
+   "source": "EMA/epar"
+  },
+  {
+   "id": "ema:ema.europa.eu/en/medicines/human/EPAR/tosmova",
+   "authority": "EMA",
+   "title": "Human medicines European public assessment report (EPAR): Tosmova (previously Tocilizumab STADA and Tofidence), tocilizumab, Date of authorisation: 20/06/2024, Revision: 5, Status: Authorised",
+   "title_en": "",
+   "url": "https://ema.europa.eu/en/medicines/human/EPAR/tosmova",
+   "published": "2026-11-11",
+   "type": "approval",
+   "areas": [],
+   "language": "en",
+   "source": "EMA/epar"
+  },
+  {
+   "id": "fda:fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fdas-regulatory-actions-over-counter-sunscreen",
+   "authority": "FDA",
+   "title": "Questions and Answers on FDA’s Regulatory Actions on Over-the-Counter Sunscreen",
+   "title_en": "",
+   "url": "https://fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fdas-regulatory-actions-over-counter-sunscreen",
+   "published": "2026-12-06",
+   "type": "guideline",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/drugs"
+  },
+  {
+   "id": "fda:fda.gov/drugs/development-resources/model-informed-drug-development-paired-meeting-program",
+   "authority": "FDA",
+   "title": "Model-Informed Drug Development Paired Meeting Program",
+   "title_en": "",
+   "url": "https://fda.gov/drugs/development-resources/model-informed-drug-development-paired-meeting-program",
+   "published": "2026-12-06",
+   "type": "other",
+   "areas": [
+    "biologic"
+   ],
+   "language": "en",
+   "source": "FDA/drugs"
+  },
+  {
+   "id": "fda:fda.gov/drugs/cder-small-business-industry-assistance-sbia/cder-sbia-chronicles-podcast",
+   "authority": "FDA",
+   "title": "CDER SBIA Chronicles (Podcast)",
+   "title_en": "",
+   "url": "https://fda.gov/drugs/cder-small-business-industry-assistance-sbia/cder-sbia-chronicles-podcast",
+   "published": "2026-12-06",
+   "type": "other",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/drugs"
+  },
+  {
+   "id": "fda:fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-testing-blood-donations-human-t-lymphotropic-viruses-i-and-ii-draft-guidance",
+   "authority": "FDA",
+   "title": "Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II | Draft Guidance for Industry",
+   "title_en": "",
+   "url": "https://fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-testing-blood-donations-human-t-lymphotropic-viruses-i-and-ii-draft-guidance",
+   "published": "2026-12-06",
+   "type": "draft",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/biologics"
+  },
+  {
+   "id": "fda:fda.gov/regulatory-information/search-fda-guidance-documents/withdrawn-guidances-biologics",
+   "authority": "FDA",
+   "title": "Withdrawn Guidances | Biologics",
+   "title_en": "",
+   "url": "https://fda.gov/regulatory-information/search-fda-guidance-documents/withdrawn-guidances-biologics",
+   "published": "2026-12-06",
+   "type": "guideline",
+   "areas": [
+    "biologic"
+   ],
+   "language": "en",
+   "source": "FDA/biologics"
+  },
+  {
+   "id": "fda:fda.gov/training-and-continuing-education/cderlearn",
+   "authority": "FDA",
+   "title": "CDERLearn",
+   "title_en": "",
+   "url": "https://fda.gov/training-and-continuing-education/cderlearn",
+   "published": "2026-12-04",
+   "type": "other",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/drugs"
+  },
+  {
+   "id": "fda:fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports",
+   "authority": "FDA",
+   "title": "Providing Submissions in Electronic Format — Postmarketing Safety Reports",
+   "title_en": "",
+   "url": "https://fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports",
+   "published": "2026-12-04",
+   "type": "safety",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/drugs"
+  },
+  {
+   "id": "fda:fda.gov/drugs/guidances-drugs/newly-added-guidance-documents-drugs",
+   "authority": "FDA",
+   "title": "Newly Added Guidance Documents | Drugs",
+   "title_en": "",
+   "url": "https://fda.gov/drugs/guidances-drugs/newly-added-guidance-documents-drugs",
+   "published": "2026-12-04",
+   "type": "guideline",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/drugs"
+  },
+  {
+   "id": "fda:fda.gov/drugs/prescribe-confidence/their-own-words-health-care-providers",
+   "authority": "FDA",
+   "title": "In Their Own Words: Health Care Providers",
+   "title_en": "",
+   "url": "https://fda.gov/drugs/prescribe-confidence/their-own-words-health-care-providers",
+   "published": "2026-12-04",
+   "type": "other",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/drugs"
+  },
+  {
+   "id": "fda:fda.gov/drugs/cder-foia-electronic-reading-room/frequently-requested-or-proactively-posted-drug-specific-and-other-records",
+   "authority": "FDA",
+   "title": "Frequently Requested or Proactively Posted Drug-Specific and Other Records",
+   "title_en": "",
+   "url": "https://fda.gov/drugs/cder-foia-electronic-reading-room/frequently-requested-or-proactively-posted-drug-specific-and-other-records",
+   "published": "2026-12-04",
+   "type": "other",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/drugs"
+  },
+  {
+   "id": "fda:fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
+   "authority": "FDA",
+   "title": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN AUGASON FARMS VEGETABLE MEDLEY",
+   "title_en": "",
+   "url": "https://fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
+   "published": "2026-12-04",
+   "type": "recall",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/recalls"
+  },
+  {
+   "id": "fda:fda.gov/drugs/development-resources/reviews-pediatric-studies-conducted-under-bpca-and-pediatric-assessments-conducted-under-prea-2012",
+   "authority": "FDA",
+   "title": "Reviews of Pediatric Studies Conducted under BPCA and Pediatric Assessments Conducted Under PREA from 2012 – Present",
+   "title_en": "",
+   "url": "https://fda.gov/drugs/development-resources/reviews-pediatric-studies-conducted-under-bpca-and-pediatric-assessments-conducted-under-prea-2012",
+   "published": "2026-12-03",
+   "type": "other",
+   "areas": [
+    "paediatric"
+   ],
+   "language": "en",
+   "source": "FDA/drugs"
+  },
+  {
+   "id": "fda:fda.gov/drugs/guidance-compliance-regulatory-information/non-compliance-letters-under-505bd1-federal-food-drug-and-cosmetic-act",
+   "authority": "FDA",
+   "title": "Non-Compliance Letters under 505B(d)(1) of the Federal Food, Drug, and Cosmetic Act",
+   "title_en": "",
+   "url": "https://fda.gov/drugs/guidance-compliance-regulatory-information/non-compliance-letters-under-505bd1-federal-food-drug-and-cosmetic-act",
+   "published": "2026-12-03",
+   "type": "law",
+   "areas": [
+    "cosmetic",
+    "paediatric"
+   ],
+   "language": "en",
+   "source": "FDA/drugs"
+  },
+  {
+   "id": "fda:fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-gcp",
+   "authority": "FDA",
+   "title": "E6(R3) Good Clinical Practice (GCP)",
+   "title_en": "",
+   "url": "https://fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-gcp",
+   "published": "2026-12-03",
+   "type": "other",
+   "areas": [
+    "clinical"
+   ],
+   "language": "en",
+   "source": "FDA/drugs"
+  },
+  {
+   "id": "fda:fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/aspen-pharmacare-holdings-ltd-701671-11242026",
+   "authority": "FDA",
+   "title": "Aspen Pharmacare Holdings, Ltd. - 701671 - 11/24/2026",
+   "title_en": "",
+   "url": "https://fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/aspen-pharmacare-holdings-ltd-701671-11242026",
+   "published": "2026-12-03",
+   "type": "other",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/drugs"
+  },
+  {
+   "id": "fda:fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/aspen-pharmacare-holdings-limited-701671-02242025",
+   "authority": "FDA",
+   "title": "Aspen Pharmacare Holdings Limited - 701671 - 02/24/2025",
+   "title_en": "",
+   "url": "https://fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/aspen-pharmacare-holdings-limited-701671-02242025",
+   "published": "2026-12-03",
+   "type": "other",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/drugs"
+  },
+  {
+   "id": "fda:fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/outin-futures-corp-684688-11182026",
+   "authority": "FDA",
+   "title": "Outin Futures Corp - 684688 - 11/18/2026",
+   "title_en": "",
+   "url": "https://fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/outin-futures-corp-684688-11182026",
+   "published": "2026-12-03",
+   "type": "other",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/drugs"
+  },
+  {
+   "id": "fda:fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/outin-futures-corp-684688-09252024",
+   "authority": "FDA",
+   "title": "Outin Futures Corp. - 684688 - 09/25/2024",
+   "title_en": "",
+   "url": "https://fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/outin-futures-corp-684688-09252024",
+   "published": "2026-12-03",
+   "type": "other",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/drugs"
+  },
+  {
+   "id": "fda:fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+   "authority": "FDA",
+   "title": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
+   "title_en": "",
+   "url": "https://fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+   "published": "2026-12-03",
+   "type": "news",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/press"
+  },
+  {
+   "id": "fda:fda.gov/medical-devices/medical-device-recalls-and-early-alerts/bag-valve-mask-resuscitator-recall-compact-medical-removes-and-updates-use-instructions-butterflybvm",
+   "authority": "FDA",
+   "title": "Bag-Valve-Mask Resuscitator Recall: Compact Medical Removes and Updates Use Instructions for ButterflyBVM Bag-Valve-Mask Resuscitators",
+   "title_en": "",
+   "url": "https://fda.gov/medical-devices/medical-device-recalls-and-early-alerts/bag-valve-mask-resuscitator-recall-compact-medical-removes-and-updates-use-instructions-butterflybvm",
+   "published": "2026-12-03",
+   "type": "safety",
+   "areas": [
+    "device"
+   ],
+   "language": "en",
+   "source": "FDA/medwatch"
+  },
+  {
+   "id": "fda:fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-outset-medical-issues-correction-tablo-hemodialysis-system-console",
+   "authority": "FDA",
+   "title": "Early Alert: Outset Medical Issues Correction for Tablo Hemodialysis System Console",
+   "title_en": "",
+   "url": "https://fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-outset-medical-issues-correction-tablo-hemodialysis-system-console",
+   "published": "2026-12-03",
+   "type": "safety",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/medwatch"
+  },
+  {
+   "id": "fda:fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
+   "authority": "FDA",
+   "title": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk",
+   "title_en": "",
+   "url": "https://fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
+   "published": "2026-12-03",
+   "type": "recall",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/recalls"
+  },
+  {
+   "id": "fda:fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
+   "authority": "FDA",
+   "title": "NOVACAB S.A.P.I. de C.V. RECALLS MULTIPLE CAKE PRODUCTS BECAUSE OF POSSIBLE HEALTH RISK",
+   "title_en": "",
+   "url": "https://fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
+   "published": "2026-12-03",
+   "type": "recall",
+   "areas": [
+    "paediatric"
+   ],
+   "language": "en",
+   "source": "FDA/recalls"
+  },
+  {
+   "id": "fda:fda.gov/vaccines-blood-biologics/whats-new-biologics/cber-takes-steps-strengthen-regulatory-oversight-quality-control-emerging-technologies",
+   "authority": "FDA",
+   "title": "CBER Takes Steps to Strengthen Regulatory Oversight & Quality Control for Emerging Technologies",
+   "title_en": "",
+   "url": "https://fda.gov/vaccines-blood-biologics/whats-new-biologics/cber-takes-steps-strengthen-regulatory-oversight-quality-control-emerging-technologies",
+   "published": "2026-12-02",
+   "type": "other",
+   "areas": [
+    "biologic",
+    "quality"
+   ],
+   "language": "en",
+   "source": "FDA/biologics"
+  },
+  {
+   "id": "fda:fda.gov/news-events/fda-meetings-conferences-and-workshops/otp-town-hall-gene-therapy-manufacturing-cmc-and-facility-readiness-blas-and-post-licensure-changes",
+   "authority": "FDA",
+   "title": "OTP Town Hall: Gene Therapy Manufacturing CMC and Facility Readiness for BLAs and Post-licensure Changes - 10/22/2025",
+   "title_en": "",
+   "url": "https://fda.gov/news-events/fda-meetings-conferences-and-workshops/otp-town-hall-gene-therapy-manufacturing-cmc-and-facility-readiness-blas-and-post-licensure-changes",
+   "published": "2026-12-02",
+   "type": "other",
+   "areas": [
+    "biologic",
+    "cgt",
+    "quality"
+   ],
+   "language": "en",
+   "source": "FDA/biologics"
+  },
+  {
+   "id": "fda:fda.gov/vaccines-blood-biologics/workshops-meetings-conferences-biologics/advancing-pediatric-cell-and-gene-therapy-clinical-trials-scientific-ethical-regulatory-and",
+   "authority": "FDA",
+   "title": "Advancing Pediatric Cell and Gene Therapy Clinical Trials: Scientific, Ethical, Regulatory, and Practical Considerations - 04/09/2026",
+   "title_en": "",
+   "url": "https://fda.gov/vaccines-blood-biologics/workshops-meetings-conferences-biologics/advancing-pediatric-cell-and-gene-therapy-clinical-trials-scientific-ethical-regulatory-and",
+   "published": "2026-12-02",
+   "type": "other",
+   "areas": [
+    "cgt",
+    "paediatric",
+    "clinical"
+   ],
+   "language": "en",
+   "source": "FDA/biologics"
+  },
+  {
+   "id": "fda:fda.gov/vaccines-blood-biologics/office-therapeutic-products-otp-events-meetings-and-workshops/otp-town-hall-best-practices-preparing-bla-submissions-cell-and-gene-therapy-products-06042026",
+   "authority": "FDA",
+   "title": "OTP Town Hall: Best Practices for Preparing BLA Submissions for Cell and Gene Therapy Products - 06/04/2026",
+   "title_en": "",
+   "url": "https://fda.gov/vaccines-blood-biologics/office-therapeutic-products-otp-events-meetings-and-workshops/otp-town-hall-best-practices-preparing-bla-submissions-cell-and-gene-therapy-products-06042026",
+   "published": "2026-12-02",
+   "type": "other",
+   "areas": [
+    "biologic",
+    "cgt"
+   ],
+   "language": "en",
+   "source": "FDA/biologics"
+  },
+  {
+   "id": "fda:fda.gov/vaccines-blood-biologics/office-therapeutic-products-otp-events-meetings-and-workshops/fda-scientific-public-workshop-next-generation-sequencing-adventitious-agent-detection-biologics",
+   "authority": "FDA",
+   "title": "FDA Scientific Public Workshop: Next-Generation Sequencing for Adventitious Agent Detection in Biologics – September 23, 2026 - 09/23/2026",
+   "title_en": "",
+   "url": "https://fda.gov/vaccines-blood-biologics/office-therapeutic-products-otp-events-meetings-and-workshops/fda-scientific-public-workshop-next-generation-sequencing-adventitious-agent-detection-biologics",
+   "published": "2026-12-02",
+   "type": "other",
+   "areas": [
+    "biologic"
+   ],
+   "language": "en",
+   "source": "FDA/biologics"
+  },
+  {
+   "id": "fda:fda.gov/vaccines-blood-biologics/biologics-guidances/blood-guidances",
+   "authority": "FDA",
+   "title": "Blood Guidances",
+   "title_en": "",
+   "url": "https://fda.gov/vaccines-blood-biologics/biologics-guidances/blood-guidances",
+   "published": "2026-12-02",
+   "type": "guideline",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/biologics"
+  },
+  {
+   "id": "fda:fda.gov/medical-devices/medical-device-recalls-and-early-alerts/reverse-central-venous-recanalization-system-recall-merit-medical-systems-removes-surfacer-inside",
+   "authority": "FDA",
+   "title": "Reverse Central Venous Recanalization System Recall: Merit Medical Systems Removes Surfacer Inside-Out Access Catheter System",
+   "title_en": "",
+   "url": "https://fda.gov/medical-devices/medical-device-recalls-and-early-alerts/reverse-central-venous-recanalization-system-recall-merit-medical-systems-removes-surfacer-inside",
+   "published": "2026-12-02",
+   "type": "safety",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/medwatch"
+  },
+  {
+   "id": "fda:fda.gov/science-research/fda-grand-rounds/fda-grand-rounds-real-world-evidence-series-reducing-uncertainty-regulatory-decisions-real-world",
+   "authority": "FDA",
+   "title": "FDA Grand Rounds - Real-World Evidence Series: Reducing Uncertainty in Regulatory Decisions with Real-World Evidence at the Center for Biologics Evaluation and Research - 12/10/2026",
+   "title_en": "",
+   "url": "https://fda.gov/science-research/fda-grand-rounds/fda-grand-rounds-real-world-evidence-series-reducing-uncertainty-regulatory-decisions-real-world",
+   "published": "2026-12-01",
+   "type": "other",
+   "areas": [
+    "biologic"
+   ],
+   "language": "en",
+   "source": "FDA/biologics"
+  },
+  {
+   "id": "fda:fda.gov/regulatory-information/search-fda-guidance-documents/use-serological-tests-reduce-risk-transfusion-transmitted-human-t-lymphotropic-virus-types-i-and-ii",
+   "authority": "FDA",
+   "title": "Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II)",
+   "title_en": "",
+   "url": "https://fda.gov/regulatory-information/search-fda-guidance-documents/use-serological-tests-reduce-risk-transfusion-transmitted-human-t-lymphotropic-virus-types-i-and-ii",
+   "published": "2026-12-01",
+   "type": "safety",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/biologics"
+  },
+  {
+   "id": "fda:fda.gov/medical-devices/medical-device-recalls-and-early-alerts/electric-bed-recall-medline-removes-or-corrects-all-medline-brand-beds-and-accessories",
+   "authority": "FDA",
+   "title": "Electric Bed Recall: Medline Removes or Corrects All Medline Brand Beds and Accessories",
+   "title_en": "",
+   "url": "https://fda.gov/medical-devices/medical-device-recalls-and-early-alerts/electric-bed-recall-medline-removes-or-corrects-all-medline-brand-beds-and-accessories",
+   "published": "2026-12-01",
+   "type": "safety",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/medwatch"
+  },
+  {
+   "id": "fda:fda.gov/medical-devices/medical-device-recalls-and-early-alerts/hemodialysis-bloodline-set-recall-b-braun-medical-inc-removes-streamline-bloodline-set-dialog",
+   "authority": "FDA",
+   "title": "Hemodialysis Bloodline Set Recall: B. Braun Medical Inc. Removes Streamline Bloodline Set for Dialog+",
+   "title_en": "",
+   "url": "https://fda.gov/medical-devices/medical-device-recalls-and-early-alerts/hemodialysis-bloodline-set-recall-b-braun-medical-inc-removes-streamline-bloodline-set-dialog",
+   "published": "2026-12-01",
+   "type": "safety",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/medwatch"
+  },
+  {
+   "id": "fda:fda.gov/safety/recalls-market-withdrawals-safety-alerts/dechra-veterinary-products-llc-recalls-eighteen-lots-tzedr-tiletamine-and-zolazepam-a11for-injection",
+   "authority": "FDA",
+   "title": "Dechra Veterinary Products, LLC Recalls Eighteen Lots of Tzed® (tiletamine and zolazepam [A1.1]for injection), 100 mg/mL, 5 mL Vials For Use in Dogs and Cats Due to Potential Presence of Particulate Matter",
+   "title_en": "",
+   "url": "https://fda.gov/safety/recalls-market-withdrawals-safety-alerts/dechra-veterinary-products-llc-recalls-eighteen-lots-tzedr-tiletamine-and-zolazepam-a11for-injection",
+   "published": "2026-12-01",
+   "type": "recall",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/recalls"
+  },
+  {
+   "id": "fda:fda.gov/vaccines-blood-biologics/development-approval-process-cber/2026-biological-device-application-approvals",
+   "authority": "FDA",
+   "title": "2026 Biological Device Application Approvals",
+   "title_en": "",
+   "url": "https://fda.gov/vaccines-blood-biologics/development-approval-process-cber/2026-biological-device-application-approvals",
+   "published": "2026-11-30",
+   "type": "approval",
+   "areas": [
+    "biologic",
+    "device"
+   ],
+   "language": "en",
+   "source": "FDA/biologics"
+  },
+  {
+   "id": "fda:fda.gov/vaccines-blood-biologics/development-approval-process-cber/2026-biological-license-application-supplement-noteworthy-approvals",
+   "authority": "FDA",
+   "title": "2026 Biological License Application Supplement Noteworthy Approvals",
+   "title_en": "",
+   "url": "https://fda.gov/vaccines-blood-biologics/development-approval-process-cber/2026-biological-license-application-supplement-noteworthy-approvals",
+   "published": "2026-11-30",
+   "type": "approval",
+   "areas": [
+    "biologic"
+   ],
+   "language": "en",
+   "source": "FDA/biologics"
+  },
+  {
+   "id": "fda:fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide",
+   "authority": "FDA",
+   "title": "Spring Wire Guide Recall: Arrow International Removes Products Containing Spring Wire Guide Components",
+   "title_en": "",
+   "url": "https://fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide",
+   "published": "2026-11-30",
+   "type": "safety",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/medwatch"
+  },
+  {
+   "id": "fda:fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
+   "authority": "FDA",
+   "title": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen",
+   "title_en": "",
+   "url": "https://fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
+   "published": "2026-11-30",
+   "type": "recall",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/recalls"
+  },
+  {
+   "id": "hc:recalls-rappels.canada.ca/en/alert-recall/medline-sparklefresh-denture-adhesive-cream",
+   "authority": "HC",
+   "title": "Medline SparkleFresh Denture Adhesive Cream",
+   "title_en": "",
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/medline-sparklefresh-denture-adhesive-cream",
+   "published": "2026-12-04",
+   "type": "recall",
+   "areas": [],
+   "language": "fr",
+   "source": "HC/recalls-en"
+  },
+  {
+   "id": "hc:recalls-rappels.canada.ca/en/alert-recall/compositcp-double-loaded-suture-anchors",
+   "authority": "HC",
+   "title": "ComposiTCP Double Loaded Suture Anchors",
+   "title_en": "",
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/compositcp-double-loaded-suture-anchors",
+   "published": "2026-12-04",
+   "type": "recall",
+   "areas": [
+    "device"
+   ],
+   "language": "fr",
+   "source": "HC/recalls-en"
+  },
+  {
+   "id": "hc:recalls-rappels.canada.ca/en/alert-recall/eufy-smart-sock",
+   "authority": "HC",
+   "title": "Eufy Smart Sock",
+   "title_en": "",
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/eufy-smart-sock",
+   "published": "2026-12-03",
+   "type": "recall",
+   "areas": [
+    "paediatric"
+   ],
+   "language": "fr",
+   "source": "HC/recalls-en"
+  },
+  {
+   "id": "hsa:hsa.gov.sg/announcements/ica-and-hsa-intercept-two-vaporiser-import-cases-in-a-day--over-2-900-vaporisers-and-700-etomidate-pods-seized-from-two-vehicles",
+   "authority": "HSA",
+   "title": "ICA and HSA Intercept Two Vaporiser Import Cases in a Day; Over 2,900 Vaporisers and 700 Etomidate Pods Seized from Two Vehicles",
+   "title_en": "",
+   "url": "https://hsa.gov.sg/announcements/ica-and-hsa-intercept-two-vaporiser-import-cases-in-a-day--over-2-900-vaporisers-and-700-etomidate-pods-seized-from-two-vehicles",
+   "published": "2026-12-05",
+   "type": "other",
+   "areas": [],
+   "language": "en",
+   "source": "HSA/announcements"
+  },
+  {
+   "id": "hsa:hsa.gov.sg/announcements/ci-labs-eczema-relief-cream",
+   "authority": "HSA",
+   "title": "CI Labs Eczema Relief Cream",
+   "title_en": "",
+   "url": "https://hsa.gov.sg/announcements/ci-labs-eczema-relief-cream",
+   "published": "2026-12-04",
+   "type": "other",
+   "areas": [],
+   "language": "en",
+   "source": "HSA/announcements"
+  },
+  {
+   "id": "hsa:hsa.gov.sg/announcements/hsa-warns-against-ci-labs-eczema-relief-cream",
+   "authority": "HSA",
+   "title": "HSA Warns Against “CI Labs Eczema Relief Cream”: Found to Contain a Potent Steroid and Four Other Undeclared Medicinal Ingredients",
+   "title_en": "",
+   "url": "https://hsa.gov.sg/announcements/hsa-warns-against-ci-labs-eczema-relief-cream",
+   "published": "2026-12-04",
+   "type": "other",
+   "areas": [],
+   "language": "en",
+   "source": "HSA/announcements"
+  },
+  {
+   "id": "hsa:hsa.gov.sg/announcements/speech-by-adj-prof--dr--raymond-chua---chief-executive-officer--health-sciences-authority-at-bloodbank-woodlands-15th-anniversary-celebration",
+   "authority": "HSA",
+   "title": "Speech by Adj Prof (Dr) Raymond Chua, Chief Executive Officer, Health Sciences Authority at Bloodbank@Woodlands 15th Anniversary Celebration",
+   "title_en": "",
+   "url": "https://hsa.gov.sg/announcements/speech-by-adj-prof--dr--raymond-chua---chief-executive-officer--health-sciences-authority-at-bloodbank-woodlands-15th-anniversary-celebration",
+   "published": "2026-12-04",
+   "type": "other",
+   "areas": [],
+   "language": "en",
+   "source": "HSA/announcements"
+  },
+  {
+   "id": "hsa:hsa.gov.sg/announcements/health-sciences-authority--singapore-red-cross-and-lifestyle-partners-bring-blood-donation-into-everyday-life",
+   "authority": "HSA",
+   "title": "Health Sciences Authority, Singapore Red Cross and Lifestyle Partners Bring Blood Donation into Everyday Life",
+   "title_en": "",
+   "url": "https://hsa.gov.sg/announcements/health-sciences-authority--singapore-red-cross-and-lifestyle-partners-bring-blood-donation-into-everyday-life",
+   "published": "2026-12-04",
+   "type": "other",
+   "areas": [],
+   "language": "en",
+   "source": "HSA/announcements"
+  },
+  {
+   "id": "hsa:hsa.gov.sg/announcements/-28-persons-caught-in-month-long-joint-operations-against-chewing-tobacco-in-little-india",
+   "authority": "HSA",
+   "title": "28 Persons Caught in Month-long Joint Operations against Chewing Tobacco in Little India",
+   "title_en": "",
+   "url": "https://hsa.gov.sg/announcements/-28-persons-caught-in-month-long-joint-operations-against-chewing-tobacco-in-little-india",
+   "published": "2026-12-02",
+   "type": "other",
+   "areas": [],
+   "language": "en",
+   "source": "HSA/announcements"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_74/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=45264&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "제14기 의약품안전지킴이 모집",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_74/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=45264&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-07",
+   "type": "safety",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_74"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_76/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=16418&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "임시마약류 지정 예고",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_76/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=16418&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-07",
+   "type": "draft",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_76"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_99/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=50581&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "[보도참고] 식약처, ‘NEXT-G, 의약품 심사의 미래를 설계하다’ 주제로 워크숍 개최",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_99/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=50581&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-07",
+   "type": "news",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_99"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_99/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=50580&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "[보도참고] 의사 필수연수 교육에 ‘의약품 부작용 피해구제’ 과정 신설",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_99/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=50580&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-07",
+   "type": "safety",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_99"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_99/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=50579&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "[보도참고] 수험생 여러분, 마약 예방 공연 보러 오세요",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_99/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=50579&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-07",
+   "type": "news",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_99"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_74/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=45263&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "(알림) 식품안심업소 지정 현황(2026.12.4. 기준)",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_74/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=45263&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-04",
+   "type": "circular",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_74"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_76/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=16417&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "2026년 12월 민간자격 등록폐지 공고",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_76/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=16417&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-04",
+   "type": "circular",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_76"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_99/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=50578&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "[보도참고] 무신고 소분·판매한 과·채가공품 회수 조치",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_99/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=50578&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-04",
+   "type": "recall",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_99"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_99/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=50577&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "식약처, GMO 완전표시제 2026년 12월 31일부터 시행",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_99/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=50577&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-04",
+   "type": "news",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_99"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_99/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=50576&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "[보도참고] 식약처, 담배 유해성분 검사기관 추가 지정",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_99/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=50576&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-04",
+   "type": "news",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_99"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_99/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=50575&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "식약처 비만치료제 불법유통에 대해 온라인부터 현장까지 끝까지 추적한다",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_99/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=50575&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-04",
+   "type": "news",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_99"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_99/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=50574&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "한-중, 식품 안전 협력 대응에 손잡아",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_99/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=50574&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-04",
+   "type": "safety",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_99"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_207/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=15210&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "「유전자변형식품등의 표시기준」 일부개정고시(식품의약품안전처 고시 제2026-79호",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_207/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=15210&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-04",
+   "type": "law",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_207"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_207/down.do?brd_id=data0008&data_tp=A&file_seq=1&seq=15210",
+   "authority": "MFDS",
+   "title": "「유전자변형식품등의 표시기준」 일부개정고시(식품의약품안전처 고시 제2026-79호, 2026.12.4.).pdf 미리보기",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_207/down.do?brd_id=data0008&data_tp=A&file_seq=1&seq=15210",
+   "published": "2026-12-04",
+   "type": "law",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_207"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_207/down.do?brd_id=data0008&data_tp=A&file_seq=2&seq=15210",
+   "authority": "MFDS",
+   "title": "「유전자변형식품등의 표시기준」 일부개정고시(식품의약품안전처 고시 제2026-79호, 2026.12.4.).hwpx 미리보기",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_207/down.do?brd_id=data0008&data_tp=A&file_seq=2&seq=15210",
+   "published": "2026-12-04",
+   "type": "law",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_207"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_207/down.do?brd_id=data0008&data_tp=A&file_seq=3&seq=15210",
+   "authority": "MFDS",
+   "title": "「유전자변형식품등의 표시기준」 일부개정고시(식품의약품안전처 고시 제2026-79호, 2026.12.4.).hwp 미리보기",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_207/down.do?brd_id=data0008&data_tp=A&file_seq=3&seq=15210",
+   "published": "2026-12-04",
+   "type": "law",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_207"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_211/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=14994&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "「유전자변형식품등의 표시기준」 고시 전문(식품의약품안전처 고시 제2026-79호",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_211/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=14994&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-04",
+   "type": "law",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_211"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_211/down.do?brd_id=data0005&data_tp=A&file_seq=1&seq=14994",
+   "authority": "MFDS",
+   "title": "「유전자변형식품등의 표시기준」 고시 전문(식품의약품안전처 고시 제2026-79호, 2026.12.4.).pdf 미리보기",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_211/down.do?brd_id=data0005&data_tp=A&file_seq=1&seq=14994",
+   "published": "2026-12-04",
+   "type": "law",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_211"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_211/down.do?brd_id=data0005&data_tp=A&file_seq=2&seq=14994",
+   "authority": "MFDS",
+   "title": "「유전자변형식품등의 표시기준」 고시 전문(식품의약품안전처 고시 제2026-79호, 2026.12.4.).hwpx 미리보기",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_211/down.do?brd_id=data0005&data_tp=A&file_seq=2&seq=14994",
+   "published": "2026-12-04",
+   "type": "law",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_211"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_211/down.do?brd_id=data0005&data_tp=A&file_seq=3&seq=14994",
+   "authority": "MFDS",
+   "title": "「유전자변형식품등의 표시기준」 고시 전문(식품의약품안전처 고시 제2026-79호, 2026.12.4.).hwp 미리보기",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_211/down.do?brd_id=data0005&data_tp=A&file_seq=3&seq=14994",
+   "published": "2026-12-04",
+   "type": "law",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_211"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_1059/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=15321&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "국가출하승인의약품의 종합적 위해도 평가 및 통보 절차",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_1059/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=15321&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-04",
+   "type": "guideline",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_1059"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_99/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=50573&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "식약처, 내년도 식의약 안전관리 예산 8,850억원 확정",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_99/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=50573&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-03",
+   "type": "safety",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_99"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_99/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=50572&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "[보도참고] 식약처, ‘임상시험용의약품 GMP 평가 운영지침’ 개정",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_99/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=50572&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-03",
+   "type": "guideline",
+   "areas": [
+    "quality",
+    "clinical"
+   ],
+   "language": "ko",
+   "source": "MFDS/m_99"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_207/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=15209&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "건강기능식품 기능성 원료 및 기준.규격 인정에 관한 규정 일부개정고시(고시 제2026-78호, `26.12.3.)",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_207/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=15209&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-03",
+   "type": "law",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_207"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_211/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=14993&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "「건강기능식품 기능성 원료 및 기준·규격 인정에 관한 규정」고시전문(제2026-78¸",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_211/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=14993&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-03",
+   "type": "law",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_211"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_211/down.do?brd_id=data0005&data_tp=A&file_seq=1&seq=14993",
+   "authority": "MFDS",
+   "title": "「건강기능식품 기능성 원료 및 기준·규격 인정에 관한 규정」 고시전문(제2026-78호¸ 2026.12.3.).hwpx 미리보기",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_211/down.do?brd_id=data0005&data_tp=A&file_seq=1&seq=14993",
+   "published": "2026-12-03",
+   "type": "law",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_211"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_1059/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=15320&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "화장품 회수폐기 처리 운영지침",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_1059/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=15320&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-03",
+   "type": "guideline",
+   "areas": [
+    "cosmetic"
+   ],
+   "language": "ko",
+   "source": "MFDS/m_1059"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_1059/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=15319&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "임상시험용의약품 GMP 평가 운영지침",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_1059/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=15319&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-03",
+   "type": "guideline",
+   "areas": [
+    "quality",
+    "clinical"
+   ],
+   "language": "ko",
+   "source": "MFDS/m_1059"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_1059/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=15318&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "생물의약품 한약(생약)제제 심사 검토서 작성 요령",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_1059/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=15318&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-03",
+   "type": "guideline",
+   "areas": [
+    "biologic",
+    "herbal"
+   ],
+   "language": "ko",
+   "source": "MFDS/m_1059"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_74/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=45262&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "식품안전나라 2026 생산실적 보고 이용방법 매뉴얼(식품, 건강기능식품, 축산물, 위생용품)",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_74/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=45262&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-02",
+   "type": "safety",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_74"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_76/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=16416&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "2026년 12월 민간자격 등록폐지 공고",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_76/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=16416&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-02",
+   "type": "circular",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_76"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_209/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=44340&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "「체외진단의료기기 제조 및 품질관리 기준」 일부개정고시안 행정예고(식품의약품안전처 공고 제2026 - 584호)",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_209/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=44340&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-02",
+   "type": "draft",
+   "areas": [
+    "device",
+    "ivd",
+    "quality"
+   ],
+   "language": "ko",
+   "source": "MFDS/m_209"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_209/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=44339&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "「식품 및 축산물 안전관리인증기준」 일부개정고시(안) 행정예고(공고 제2026-583호",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_209/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=44339&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-02",
+   "type": "draft",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_209"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_209/down.do?brd_id=data0009&data_tp=A&file_seq=1&seq=44339",
+   "authority": "MFDS",
+   "title": "★ 식품 및 축산물 안전관리인증기준 일부개정고시(안) 행정예고(공고 제2026-583호, 2026.12.2.).pdf 미리보기",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_209/down.do?brd_id=data0009&data_tp=A&file_seq=1&seq=44339",
+   "published": "2026-12-02",
+   "type": "draft",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_209"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_209/down.do?brd_id=data0009&data_tp=A&file_seq=5&seq=44339",
+   "authority": "MFDS",
+   "title": "★ 식품 및 축산물 안전관리인증기준 일부개정고시(안) 행정예고(공고 제2026-583호, 2026.12.2.).hwpx 미리보기",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_209/down.do?brd_id=data0009&data_tp=A&file_seq=5&seq=44339",
+   "published": "2026-12-02",
+   "type": "draft",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_209"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_209/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=44338&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "「식품 및 축산물 안전관리인증기준」 일부개정고시(안) 행정예고(공고 제2026-582호",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_209/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=44338&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-02",
+   "type": "draft",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_209"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_209/down.do?brd_id=data0009&data_tp=A&file_seq=1&seq=44338",
+   "authority": "MFDS",
+   "title": "☆ 식품 및 축산물 안전관리인증기준 일부개정고시(안) 행정예고(공고 제2026-582호, 2026.12.2.).pdf 미리보기",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_209/down.do?brd_id=data0009&data_tp=A&file_seq=1&seq=44338",
+   "published": "2026-12-02",
+   "type": "draft",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_209"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_209/down.do?brd_id=data0009&data_tp=A&file_seq=2&seq=44338",
+   "authority": "MFDS",
+   "title": "☆ 식품 및 축산물 안전관리인증기준 일부개정고시(안) 행정예고(공고 제2026-582호, 2026.12.2.).hwpx 미리보기",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_209/down.do?brd_id=data0009&data_tp=A&file_seq=2&seq=44338",
+   "published": "2026-12-02",
+   "type": "draft",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_209"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_76/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=16415&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "희귀의약품 지정 공고",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_76/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=16415&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-01",
+   "type": "circular",
+   "areas": [
+    "orphan"
+   ],
+   "language": "ko",
+   "source": "MFDS/m_76"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_76/down.do?brd_id=ntc0004&data_tp=A&file_seq=1&seq=16415",
+   "authority": "MFDS",
+   "title": "희귀의약품 지정 공고(제2026-577호， 2026.12.1.).hwpx 미리보기",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_76/down.do?brd_id=ntc0004&data_tp=A&file_seq=1&seq=16415",
+   "published": "2026-12-01",
+   "type": "circular",
+   "areas": [
+    "orphan"
+   ],
+   "language": "ko",
+   "source": "MFDS/m_76"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_76/down.do?brd_id=ntc0004&data_tp=A&file_seq=2&seq=16415",
+   "authority": "MFDS",
+   "title": "희귀의약품 지정 공고(제2026-577호， 2026.12.1.).pdf 미리보기",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_76/down.do?brd_id=ntc0004&data_tp=A&file_seq=2&seq=16415",
+   "published": "2026-12-01",
+   "type": "circular",
+   "areas": [
+    "orphan"
+   ],
+   "language": "ko",
+   "source": "MFDS/m_76"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_1059/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=15317&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "해외정보리포터 운영에 관한 지침",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_1059/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=15317&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-12-01",
+   "type": "guideline",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_1059"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_74/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=45261&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "(알림) 식품안심업소 지정 현황(2026.11.30. 기준)",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_74/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=45261&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-11-30",
+   "type": "circular",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_74"
+  },
+  {
+   "id": "mhra:gov.uk/government/publications/risk-based-approach-for-clinical-evidence-requirements-for-companion-diagnostics-cdx",
+   "authority": "MHRA",
+   "title": "Risk-based approach for Clinical Evidence Requirements for Companion Diagnostics (CDx)",
+   "title_en": "",
+   "url": "https://gov.uk/government/publications/risk-based-approach-for-clinical-evidence-requirements-for-companion-diagnostics-cdx",
+   "published": "2026-12-03",
+   "type": "safety",
+   "areas": [],
+   "language": "en",
+   "source": "MHRA/guidance"
+  },
+  {
+   "id": "mhra:gov.uk/drug-device-alerts/steriflush-prefilled-syringes-supplied-in-procedure-packs-stop-using-affected-products-and-quarantine-all-remaining-stock",
+   "authority": "MHRA",
+   "title": "Steriflush prefilled syringes supplied in Procedure Packs: stop using affected products and quarantine all remaining stock DSI/2026/015",
+   "title_en": "",
+   "url": "https://gov.uk/drug-device-alerts/steriflush-prefilled-syringes-supplied-in-procedure-packs-stop-using-affected-products-and-quarantine-all-remaining-stock",
+   "published": "2026-12-03",
+   "type": "recall",
+   "areas": [
+    "quality"
+   ],
+   "language": "en",
+   "source": "MHRA/alerts"
+  },
+  {
+   "id": "mhra:gov.uk/drug-device-alerts/field-safety-notices-23-to-27-november-2026",
+   "authority": "MHRA",
+   "title": "Field Safety Notices: 23 to 27 November 2026",
+   "title_en": "",
+   "url": "https://gov.uk/drug-device-alerts/field-safety-notices-23-to-27-november-2026",
+   "published": "2026-12-02",
+   "type": "recall",
+   "areas": [],
+   "language": "en",
+   "source": "MHRA/alerts"
+  },
+  {
+   "id": "pmda:pmda.go.jp/recruit/0881.html",
+   "authority": "PMDA",
+   "title": "採用 New 事務補助員（医薬品等の安全性情報の収集業務（技術系））の募集について",
+   "title_en": "",
+   "url": "https://pmda.go.jp/recruit/0881.html",
+   "published": "2026-12-03",
+   "type": "safety",
+   "areas": [],
+   "language": "ja",
+   "source": "PMDA/shinchaku"
+  },
+  {
+   "id": "pmda:pmda.go.jp/procurements/public-bidding/general-competition/1714.html",
+   "authority": "PMDA",
+   "title": "調達 New 一般競争入札公告（生産性の向上（業務効率化・合理化）を推進するチームマネジメントに関するワークショップ型研修）",
+   "title_en": "",
+   "url": "https://pmda.go.jp/procurements/public-bidding/general-competition/1714.html",
+   "published": "2026-12-03",
+   "type": "circular",
+   "areas": [],
+   "language": "ja",
+   "source": "PMDA/shinchaku"
+  },
+  {
+   "id": "pmda:pmda.go.jp/rs-std-jp/standards-development/jp/pub-comments/jp/0269.html",
+   "authority": "PMDA",
+   "title": "薬局方 パブコメ New 日本薬局方収載原案に関する改正案の報告について（2026年12月）",
+   "title_en": "",
+   "url": "https://pmda.go.jp/rs-std-jp/standards-development/jp/pub-comments/jp/0269.html",
+   "published": "2026-12-01",
+   "type": "draft",
+   "areas": [
+    "quality"
+   ],
+   "language": "ja",
+   "source": "PMDA/shinchaku"
+  },
+  {
+   "id": "pmda:pmda.go.jp/rs-std-jp/standards-development/jp/pub-comments/jp/0268.html",
+   "authority": "PMDA",
+   "title": "薬局方 パブコメ New 日本薬局方収載原案に関するご意見の募集について（2026年12月分 その1）",
+   "title_en": "",
+   "url": "https://pmda.go.jp/rs-std-jp/standards-development/jp/pub-comments/jp/0268.html",
+   "published": "2026-12-01",
+   "type": "draft",
+   "areas": [
+    "quality"
+   ],
+   "language": "ja",
+   "source": "PMDA/shinchaku"
+  },
+  {
+   "id": "pmda:pmda.go.jp/rs-std-jp/standards-development/jp/pub-comments/jp/0270.html",
+   "authority": "PMDA",
+   "title": "薬局方 パブコメ New 日本薬局方収載原案に関するご意見の募集について（2026年12月分 その2）",
+   "title_en": "",
+   "url": "https://pmda.go.jp/rs-std-jp/standards-development/jp/pub-comments/jp/0270.html",
+   "published": "2026-12-01",
+   "type": "draft",
+   "areas": [
+    "quality"
+   ],
+   "language": "ja",
+   "source": "PMDA/shinchaku"
+  },
+  {
+   "id": "sfda:sfda.gov.sa/ar/news/21750",
+   "authority": "SFDA",
+   "title": "الغذاء والدواء\" و\"الفروسية\" توقّعان مذكرة تفاهم في مجال أدوية الخيل وأعلافها",
+   "title_en": "",
+   "url": "https://sfda.gov.sa/ar/news/21750",
+   "published": "2026-12-01",
+   "type": "news",
+   "areas": [],
+   "language": "ar",
+   "source": "SFDA/news-ar"
+  },
+  {
+   "id": "sfda:sfda.gov.sa/en/news/21750",
+   "authority": "SFDA",
+   "title": "SFDA Signs Memorandum of Understanding with the Saudi Equestrian Authority on Equine Medicines and Feed",
+   "title_en": "",
+   "url": "https://sfda.gov.sa/en/news/21750",
+   "published": "2026-12-01",
+   "type": "news",
+   "areas": [],
+   "language": "en",
+   "source": "SFDA/news-en"
+  },
+  {
+   "id": "swissmedic:swissmedic.ch/swissmedic/de/home/humanarzneimittel/marktueberwachung/out-of-stock/bewilligte-gesuche/out-of-stock-syntocinon-konzentrat-zur-herstellung-einer-injektions-infusionsloesung.html",
+   "authority": "Swissmedic",
+   "title": "Out-of-Stock – Syntocinon, Konzentrat zur Herstellung einer Injektions-/Infusionslösung",
+   "title_en": "",
+   "url": "https://swissmedic.ch/swissmedic/de/home/humanarzneimittel/marktueberwachung/out-of-stock/bewilligte-gesuche/out-of-stock-syntocinon-konzentrat-zur-herstellung-einer-injektions-infusionsloesung.html",
+   "published": "2026-11-30",
+   "type": "safety",
+   "areas": [],
+   "language": "de",
+   "source": "Swissmedic/sicherheit"
+  }
+ ],
+ "revised": [
+  {
+   "id": "cofepris:gob.mx/cofepris/documentos/alertas-sanitarias-de-medicamentos",
+   "authority": "COFEPRIS",
+   "title": "Continuar leyendo",
+   "title_en": "",
+   "url": "https://gob.mx/cofepris/documentos/alertas-sanitarias-de-medicamentos",
+   "published": "2026-12-02",
+   "type": "other",
+   "areas": [],
+   "language": "es",
+   "source": "COFEPRIS/documentos",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-11-26",
+     "to": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "cofepris:gob.mx/cofepris/documentos/aviso-de-riesgo-344496",
+   "authority": "COFEPRIS",
+   "title": "Continuar leyendo",
+   "title_en": "",
+   "url": "https://gob.mx/cofepris/documentos/aviso-de-riesgo-344496",
+   "published": "2026-12-02",
+   "type": "other",
+   "areas": [],
+   "language": "es",
+   "source": "COFEPRIS/documentos",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-11-26",
+     "to": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "cofepris:gob.mx/cofepris/documentos/listado-de-resoluciones-disponibles",
+   "authority": "COFEPRIS",
+   "title": "Continuar leyendo",
+   "title_en": "",
+   "url": "https://gob.mx/cofepris/documentos/listado-de-resoluciones-disponibles",
+   "published": "2026-11-30",
+   "type": "other",
+   "areas": [],
+   "language": "es",
+   "source": "COFEPRIS/documentos",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-11-19",
+     "to": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "ema:ema.europa.eu/en/veterinary-regulatory-overview/antimicrobial-resistance-veterinary-medicine/european-sales-use-antimicrobials-veterinary-medicine-esuavet-annual-surveillance-reports",
+   "authority": "EMA",
+   "title": "European Sales and Use of Antimicrobials for Veterinary Medicine (ESUAvet) annual surveillance reports",
+   "title_en": "",
+   "url": "https://ema.europa.eu/en/veterinary-regulatory-overview/antimicrobial-resistance-veterinary-medicine/european-sales-use-antimicrobials-veterinary-medicine-esuavet-annual-surveillance-reports",
+   "published": "2026-12-07",
+   "type": "other",
+   "areas": [],
+   "language": "en",
+   "source": "EMA/whatsnew",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-10-19",
+     "to": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "ema:ema.europa.eu/en/medicines/human/EPAR/pradaxa",
+   "authority": "EMA",
+   "title": "Human medicines European public assessment report (EPAR): Pradaxa, dabigatran etexilate, Date of authorisation: 17/03/2008, Revision: 48, Status: Authorised",
+   "title_en": "",
+   "url": "https://ema.europa.eu/en/medicines/human/EPAR/pradaxa",
+   "published": "2026-12-04",
+   "type": "approval",
+   "areas": [],
+   "language": "en",
+   "source": "EMA/epar",
+   "changes": [
+    {
+     "field": "title",
+     "from": "Human medicines European public assessment report (EPAR): Pradaxa, dabigatran etexilate, Date of authorisation: 17/03/2008, Revision: 47, Status: Authorised",
+     "to": "Human medicines European public assessment report (EPAR): Pradaxa, dabigatran etexilate, Date of authorisation: 17/03/2008, Revision: 48, Status: Authorised"
+    },
+    {
+     "field": "published",
+     "from": "2026-10-28",
+     "to": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "ema:ema.europa.eu/en/events/european-platform-regulatory-science-research-meeting-october-2026",
+   "authority": "EMA",
+   "title": "European platform for regulatory science research meeting: October 2026, Online, European Medicines Agency, Amsterdam, the Netherlands, from 22 October 2026, 09:00 (CEST) to 22 October 2026, 17:00 (CEST)",
+   "title_en": "",
+   "url": "https://ema.europa.eu/en/events/european-platform-regulatory-science-research-meeting-october-2026",
+   "published": "2026-12-04",
+   "type": "other",
+   "areas": [],
+   "language": "en",
+   "source": "EMA/whatsnew",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-11-13",
+     "to": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "ema:ema.europa.eu/en/events/sixth-veterinary-big-data-stakeholder-forum",
+   "authority": "EMA",
+   "title": "Sixth Veterinary Big Data Stakeholder Forum, European Medicines Agency, Amsterdam, the Netherlands, from 10 November 2026, 13:00 (CET) to 10 November 2026, 17:30 (CET)",
+   "title_en": "",
+   "url": "https://ema.europa.eu/en/events/sixth-veterinary-big-data-stakeholder-forum",
+   "published": "2026-12-03",
+   "type": "other",
+   "areas": [],
+   "language": "en",
+   "source": "EMA/whatsnew",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-11-16",
+     "to": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "ema:ema.europa.eu/en/medicines/human/EPAR/bimervax",
+   "authority": "EMA",
+   "title": "Human medicines European public assessment report (EPAR): Bimervax, COVID-19 Vaccine (recombinant, adjuvanted), Date of authorisation: 30/03/2023, Revision: 17, Status: Authorised",
+   "title_en": "",
+   "url": "https://ema.europa.eu/en/medicines/human/EPAR/bimervax",
+   "published": "2026-12-03",
+   "type": "approval",
+   "areas": [
+    "vaccine"
+   ],
+   "language": "en",
+   "source": "EMA/whatsnew",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-11-26",
+     "to": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "ema:ema.europa.eu/en/medicines/veterinary/EPAR/stemyca",
+   "authority": "EMA",
+   "title": "Veterinary medicines European public assessment report (EPAR): Stemyca, equine umbilical cord mesenchymal stem cells, Status: Authorised",
+   "title_en": "",
+   "url": "https://ema.europa.eu/en/medicines/veterinary/EPAR/stemyca",
+   "published": "2026-12-02",
+   "type": "approval",
+   "areas": [],
+   "language": "en",
+   "source": "EMA/whatsnew",
+   "changes": [
+    {
+     "field": "title",
+     "from": "Veterinary medicines European public assessment report (EPAR): Stemyca, equine umbilical cord mesenchymal stem cells, Status: Opinion",
+     "to": "Veterinary medicines European public assessment report (EPAR): Stemyca, equine umbilical cord mesenchymal stem cells, Status: Authorised"
+    },
+    {
+     "field": "published",
+     "from": "2026-10-09",
+     "to": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "ema:ema.europa.eu/en/medicines/human/EPAR/saphnelo",
+   "authority": "EMA",
+   "title": "Human medicines European public assessment report (EPAR): Saphnelo, anifrolumab, Date of authorisation: 14/02/2022, Revision: 13, Status: Authorised",
+   "title_en": "",
+   "url": "https://ema.europa.eu/en/medicines/human/EPAR/saphnelo",
+   "published": "2026-12-02",
+   "type": "approval",
+   "areas": [],
+   "language": "en",
+   "source": "EMA/whatsnew",
+   "changes": [
+    {
+     "field": "title",
+     "from": "Human medicines European public assessment report (EPAR): Saphnelo, anifrolumab, Date of authorisation: 14/02/2022, Revision: 12, Status: Authorised",
+     "to": "Human medicines European public assessment report (EPAR): Saphnelo, anifrolumab, Date of authorisation: 14/02/2022, Revision: 13, Status: Authorised"
+    },
+    {
+     "field": "published",
+     "from": "2026-10-16",
+     "to": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "ema:ema.europa.eu/en/medicines/human/EPAR/kalydeco",
+   "authority": "EMA",
+   "title": "Human medicines European public assessment report (EPAR): Kalydeco, ivacaftor, Date of authorisation: 23/07/2012, Revision: 49, Status: Authorised",
+   "title_en": "",
+   "url": "https://ema.europa.eu/en/medicines/human/EPAR/kalydeco",
+   "published": "2026-12-02",
+   "type": "approval",
+   "areas": [],
+   "language": "en",
+   "source": "EMA/whatsnew",
+   "changes": [
+    {
+     "field": "title",
+     "from": "Human medicines European public assessment report (EPAR): Kalydeco, ivacaftor, Date of authorisation: 23/07/2012, Revision: 48, Status: Authorised",
+     "to": "Human medicines European public assessment report (EPAR): Kalydeco, ivacaftor, Date of authorisation: 23/07/2012, Revision: 49, Status: Authorised"
+    },
+    {
+     "field": "published",
+     "from": "2026-11-23",
+     "to": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "ema:ema.europa.eu/en/documents/regulatory-procedural-guideline/list-centrally-authorised-products-safety-related-changes-product-information_en.xlsx",
+   "authority": "EMA",
+   "title": "List of centrally authorised products with safety-related changes to the product information",
+   "title_en": "",
+   "url": "https://ema.europa.eu/en/documents/regulatory-procedural-guideline/list-centrally-authorised-products-safety-related-changes-product-information_en.xlsx",
+   "published": "2026-12-02",
+   "type": "guideline",
+   "areas": [],
+   "language": "en",
+   "source": "EMA/regguide",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-10-30",
+     "to": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "ema:ema.europa.eu/en/medicines/human/EPAR/afinitor",
+   "authority": "EMA",
+   "title": "Human medicines European public assessment report (EPAR): Afinitor, everolimus, Date of authorisation: 02/08/2009, Revision: 34, Status: Authorised",
+   "title_en": "",
+   "url": "https://ema.europa.eu/en/medicines/human/EPAR/afinitor",
+   "published": "2026-12-01",
+   "type": "approval",
+   "areas": [],
+   "language": "en",
+   "source": "EMA/whatsnew",
+   "changes": [
+    {
+     "field": "title",
+     "from": "Human medicines European public assessment report (EPAR): Afinitor, everolimus, Date of authorisation: 02/08/2009, Revision: 33, Status: Authorised",
+     "to": "Human medicines European public assessment report (EPAR): Afinitor, everolimus, Date of authorisation: 02/08/2009, Revision: 34, Status: Authorised"
+    },
+    {
+     "field": "published",
+     "from": "2026-10-20",
+     "to": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "fda:fda.gov/industry/prescription-drug-user-fee-amendments/pdufa-and-bsufa-quarterly-hiring-updates",
+   "authority": "FDA",
+   "title": "PDUFA and BsUFA Quarterly Hiring Updates",
+   "title_en": "",
+   "url": "https://fda.gov/industry/prescription-drug-user-fee-amendments/pdufa-and-bsufa-quarterly-hiring-updates",
+   "published": "2026-12-04",
+   "type": "other",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/drugs",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-11-08",
+     "to": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "fda:fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
+   "authority": "FDA",
+   "title": "What's New Related to Drugs",
+   "title_en": "",
+   "url": "https://fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
+   "published": "2026-12-04",
+   "type": "other",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/drugs",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-11-13",
+     "to": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "fda:fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+   "authority": "FDA",
+   "title": "Drugs@FDA Data Files",
+   "title_en": "",
+   "url": "https://fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+   "published": "2026-12-04",
+   "type": "other",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/drugs",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-11-27",
+     "to": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "fda:fda.gov/industry/generic-drug-user-fee-amendments/generic-drug-facilities-sites-and-organization-lists",
+   "authority": "FDA",
+   "title": "Generic Drug Facilities, Sites and Organization Lists",
+   "title_en": "",
+   "url": "https://fda.gov/industry/generic-drug-user-fee-amendments/generic-drug-facilities-sites-and-organization-lists",
+   "published": "2026-12-03",
+   "type": "other",
+   "areas": [
+    "generic"
+   ],
+   "language": "en",
+   "source": "FDA/drugs",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-11-27",
+     "to": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "fda:fda.gov/drugs/biosimilars/biosimilar-product-information",
+   "authority": "FDA",
+   "title": "Biosimilar Product Information",
+   "title_en": "",
+   "url": "https://fda.gov/drugs/biosimilars/biosimilar-product-information",
+   "published": "2026-12-03",
+   "type": "other",
+   "areas": [
+    "biosimilar"
+   ],
+   "language": "en",
+   "source": "FDA/biologics",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-10-28",
+     "to": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "fda:fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
+   "authority": "FDA",
+   "title": "What’s New for Biologics",
+   "title_en": "",
+   "url": "https://fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
+   "published": "2026-12-03",
+   "type": "other",
+   "areas": [
+    "biologic"
+   ],
+   "language": "en",
+   "source": "FDA/biologics",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-11-20",
+     "to": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "fda:fda.gov/vaccines-blood-biologics/guidance-compliance-regulatory-information-biologics/biologics-procedures-sopps",
+   "authority": "FDA",
+   "title": "Biologics Procedures (SOPPs)",
+   "title_en": "",
+   "url": "https://fda.gov/vaccines-blood-biologics/guidance-compliance-regulatory-information-biologics/biologics-procedures-sopps",
+   "published": "2026-12-03",
+   "type": "other",
+   "areas": [
+    "biologic"
+   ],
+   "language": "en",
+   "source": "FDA/biologics",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-11-19",
+     "to": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "fda:fda.gov/industry/fda-rare-disease-innovation-hub/rare-disease-framework",
+   "authority": "FDA",
+   "title": "Rare Disease Framework",
+   "title_en": "",
+   "url": "https://fda.gov/industry/fda-rare-disease-innovation-hub/rare-disease-framework",
+   "published": "2026-12-03",
+   "type": "other",
+   "areas": [
+    "orphan"
+   ],
+   "language": "en",
+   "source": "FDA/biologics",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-11-25",
+     "to": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "fda:fda.gov/vaccines-blood-biologics/whats-new-biologics/statement-deramiocel-bla-duchenne-muscular-dystrophy",
+   "authority": "FDA",
+   "title": "Statement on Deramiocel BLA for Duchenne Muscular Dystrophy",
+   "title_en": "",
+   "url": "https://fda.gov/vaccines-blood-biologics/whats-new-biologics/statement-deramiocel-bla-duchenne-muscular-dystrophy",
+   "published": "2026-12-02",
+   "type": "news",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/biologics",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-11-20",
+     "to": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "fda:fda.gov/vaccines-blood-biologics/biologics-guidances/recently-issued-biologics-guidance-documents",
+   "authority": "FDA",
+   "title": "Recently Issued Biologics Guidance Documents",
+   "title_en": "",
+   "url": "https://fda.gov/vaccines-blood-biologics/biologics-guidances/recently-issued-biologics-guidance-documents",
+   "published": "2026-12-01",
+   "type": "guideline",
+   "areas": [
+    "biologic"
+   ],
+   "language": "en",
+   "source": "FDA/drugs",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-10-23",
+     "to": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "fda:fda.gov/advisory-committees/advisory-committee-calendar/cellular-tissue-and-gene-therapies-advisory-committee-july-30-2026-meeting-announcement-07302026",
+   "authority": "FDA",
+   "title": "Cellular, Tissue, and Gene Therapies Advisory Committee July 30, 2026 Meeting Announcement - 07/30/2026",
+   "title_en": "",
+   "url": "https://fda.gov/advisory-committees/advisory-committee-calendar/cellular-tissue-and-gene-therapies-advisory-committee-july-30-2026-meeting-announcement-07302026",
+   "published": "2026-11-30",
+   "type": "circular",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/biologics",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-11-24",
+     "to": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "fda:fda.gov/safety/recalls-market-withdrawals-safety-alerts/breckenridge-pharmaceutical-inc-issues-voluntary-nationwide-consumer-level-recall-one-lot",
+   "authority": "FDA",
+   "title": "Breckenridge Pharmaceutical, Inc. Issues Voluntary Nationwide Consumer-Level Recall of One Lot of Propranolol Hydrochloride Extended-Release Capsules, USP, 60 mg, Due to Potential Metal Contamination",
+   "title_en": "",
+   "url": "https://fda.gov/safety/recalls-market-withdrawals-safety-alerts/breckenridge-pharmaceutical-inc-issues-voluntary-nationwide-consumer-level-recall-one-lot",
+   "published": "2026-11-20",
+   "type": "safety",
+   "areas": [
+    "small-molecule"
+   ],
+   "language": "en",
+   "source": "FDA/drugs",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-11-16",
+     "to": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "id": "fda:fda.gov/safety/recalls-market-withdrawals-safety-alerts/green-lumber-holdings-llc-issues-recall-and-consumer-safety-alert",
+   "authority": "FDA",
+   "title": "Green Lumber Holdings, LLC Issues Recall and Consumer Safety Alert",
+   "title_en": "",
+   "url": "https://fda.gov/safety/recalls-market-withdrawals-safety-alerts/green-lumber-holdings-llc-issues-recall-and-consumer-safety-alert",
+   "published": "2026-11-19",
+   "type": "recall",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/drugs",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-11-19",
+     "to": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "id": "fda:fda.gov/safety/recalls-market-withdrawals-safety-alerts/green-lumber-holdings-llc-issues-recall-and-consumer-safety-alert",
+   "authority": "FDA",
+   "title": "Green Lumber Holdings, LLC Issues Recall and Consumer Safety Alert",
+   "title_en": "",
+   "url": "https://fda.gov/safety/recalls-market-withdrawals-safety-alerts/green-lumber-holdings-llc-issues-recall-and-consumer-safety-alert",
+   "published": "2026-11-19",
+   "type": "recall",
+   "areas": [],
+   "language": "en",
+   "source": "FDA/drugs",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-11-24",
+     "to": "2026-11-19"
+    }
+   ]
+  },
+  {
+   "id": "fda:fda.gov/safety/recalls-market-withdrawals-safety-alerts/medical-device-correction-update-lunar-g3-bpap-system-model-lg3800-30vt",
+   "authority": "FDA",
+   "title": "Medical Device Correction Update Luna® G3 BPAP System (Model LG3800-30VT)",
+   "title_en": "",
+   "url": "https://fda.gov/safety/recalls-market-withdrawals-safety-alerts/medical-device-correction-update-lunar-g3-bpap-system-model-lg3800-30vt",
+   "published": "2026-11-17",
+   "type": "recall",
+   "areas": [
+    "device"
+   ],
+   "language": "en",
+   "source": "FDA/medwatch",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-11-17",
+     "to": "2026-11-19"
+    }
+   ]
+  },
+  {
+   "id": "fda:fda.gov/safety/recalls-market-withdrawals-safety-alerts/medical-device-correction-update-lunar-g3-bpap-system-model-lg3800-30vt",
+   "authority": "FDA",
+   "title": "Medical Device Correction Update Luna® G3 BPAP System (Model LG3800-30VT)",
+   "title_en": "",
+   "url": "https://fda.gov/safety/recalls-market-withdrawals-safety-alerts/medical-device-correction-update-lunar-g3-bpap-system-model-lg3800-30vt",
+   "published": "2026-11-17",
+   "type": "recall",
+   "areas": [
+    "device"
+   ],
+   "language": "en",
+   "source": "FDA/medwatch",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-11-19",
+     "to": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "id": "hc:canada.ca/en/health-canada/services/drugs-health-products/medeffect-canada/adverse-reaction-database.html",
+   "authority": "HC",
+   "title": "Monthly update to the Canada Vigilance adverse reaction online database",
+   "title_en": "",
+   "url": "https://canada.ca/en/health-canada/services/drugs-health-products/medeffect-canada/adverse-reaction-database.html",
+   "published": "2026-12-04",
+   "type": "safety",
+   "areas": [
+    "pv"
+   ],
+   "language": "en",
+   "source": "HC/medeffect-en",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-11-13",
+     "to": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "hc:canada.ca/fr/sante-canada/services/medicaments-produits-sante/medeffet-canada/base-donnees-effets-indesirables.html",
+   "authority": "HC",
+   "title": "Mise à jour mensuelle de la Base de données en ligne des effets indésirables de Canada Vigilance",
+   "title_en": "",
+   "url": "https://canada.ca/fr/sante-canada/services/medicaments-produits-sante/medeffet-canada/base-donnees-effets-indesirables.html",
+   "published": "2026-12-04",
+   "type": "safety",
+   "areas": [],
+   "language": "fr",
+   "source": "HC/medeffect-fr",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-11-13",
+     "to": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "hc:canada.ca/en/health-canada/services/drugs-health-products/medeffect-canada/safety-reviews/new.html",
+   "authority": "HC",
+   "title": "Monthly update to the list of new safety and effectiveness reviews for health products",
+   "title_en": "",
+   "url": "https://canada.ca/en/health-canada/services/drugs-health-products/medeffect-canada/safety-reviews/new.html",
+   "published": "2026-12-02",
+   "type": "safety",
+   "areas": [],
+   "language": "en",
+   "source": "HC/medeffect-en",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-11-04",
+     "to": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "hc:canada.ca/fr/sante-canada/services/medicaments-produits-sante/medeffet-canada/examens-innocuite/nouveaux.html",
+   "authority": "HC",
+   "title": "Mise à jour mensuelle de la liste des nouveaux examens de l’innocuité ou de la sûreté et de l’efficacité pour les produits de santé",
+   "title_en": "",
+   "url": "https://canada.ca/fr/sante-canada/services/medicaments-produits-sante/medeffet-canada/examens-innocuite/nouveaux.html",
+   "published": "2026-12-02",
+   "type": "safety",
+   "areas": [],
+   "language": "fr",
+   "source": "HC/medeffect-fr",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-11-04",
+     "to": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "mhra:gov.uk/government/publications/register-of-brokers-authorised-to-deal-in-human-medicines",
+   "authority": "MHRA",
+   "title": "Register of brokers authorised to deal in human medicines",
+   "title_en": "",
+   "url": "https://gov.uk/government/publications/register-of-brokers-authorised-to-deal-in-human-medicines",
+   "published": "2026-12-04",
+   "type": "approval",
+   "areas": [],
+   "language": "en",
+   "source": "MHRA/guidance",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-11-10",
+     "to": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "mhra:gov.uk/government/publications/medicines-terminated-and-cancelled-manufacturing-and-wholesale-dealer-licences",
+   "authority": "MHRA",
+   "title": "Medicines: terminated and cancelled manufacturing and wholesale dealer licences",
+   "title_en": "",
+   "url": "https://gov.uk/government/publications/medicines-terminated-and-cancelled-manufacturing-and-wholesale-dealer-licences",
+   "published": "2026-12-04",
+   "type": "other",
+   "areas": [
+    "quality"
+   ],
+   "language": "en",
+   "source": "MHRA/guidance",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-11-10",
+     "to": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "mhra:gov.uk/guidance/access-new-active-substance-nas-work-sharing-initiative",
+   "authority": "MHRA",
+   "title": "Access, new active substance and biosimilar work sharing initiatives",
+   "title_en": "",
+   "url": "https://gov.uk/guidance/access-new-active-substance-nas-work-sharing-initiative",
+   "published": "2026-12-02",
+   "type": "law",
+   "areas": [
+    "biosimilar"
+   ],
+   "language": "en",
+   "source": "MHRA/guidance",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-10-27",
+     "to": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "mhra:gov.uk/government/publications/covid-19-test-validation-approved-products",
+   "authority": "MHRA",
+   "title": "COVID-19 test validation approved products",
+   "title_en": "",
+   "url": "https://gov.uk/government/publications/covid-19-test-validation-approved-products",
+   "published": "2026-12-02",
+   "type": "approval",
+   "areas": [],
+   "language": "en",
+   "source": "MHRA/guidance",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-11-18",
+     "to": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "mhra:gov.uk/guidance/opportunities-for-patients-and-the-public-to-be-involved-in-the-work-of-the-mhra",
+   "authority": "MHRA",
+   "title": "Opportunities for patients and the public to be involved in the work of the MHRA",
+   "title_en": "",
+   "url": "https://gov.uk/guidance/opportunities-for-patients-and-the-public-to-be-involved-in-the-work-of-the-mhra",
+   "published": "2026-11-30",
+   "type": "other",
+   "areas": [],
+   "language": "en",
+   "source": "MHRA/guidance",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-10-22",
+     "to": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/safety/info-services/drugs/calling-attention/revision-of-precautions/0375.html",
+   "authority": "PMDA",
+   "title": "安全 New 使用上の注意の改訂指示通知（医薬品）2026年12月7日付（厚生労働省より発出）を掲載しました",
+   "title_en": "",
+   "url": "https://pmda.go.jp/safety/info-services/drugs/calling-attention/revision-of-precautions/0375.html",
+   "published": "2026-12-07",
+   "type": "safety",
+   "areas": [],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "安全 使用上の注意の改訂指示通知（医薬品）2026年10月27日付（厚生労働省より発出）を掲載しました",
+     "to": "安全 New 使用上の注意の改訂指示通知（医薬品）2026年12月7日付（厚生労働省より発出）を掲載しました"
+    },
+    {
+     "field": "published",
+     "from": "2026-10-27",
+     "to": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/safety/info-services/drugs/calling-attention/risk-communications/0001.html",
+   "authority": "PMDA",
+   "title": "安全 New 「医薬品に関する評価中のリスク等の情報について」を掲載しました",
+   "title_en": "",
+   "url": "https://pmda.go.jp/safety/info-services/drugs/calling-attention/risk-communications/0001.html",
+   "published": "2026-12-07",
+   "type": "safety",
+   "areas": [],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "安全 「医薬品に関する評価中のリスク等の情報について」を掲載しました",
+     "to": "安全 New 「医薬品に関する評価中のリスク等の情報について」を掲載しました"
+    },
+    {
+     "field": "published",
+     "from": "2026-10-27",
+     "to": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/review-services/drug-reviews/about-reviews/devices/0048.html",
+   "authority": "PMDA",
+   "title": "審査 New プログラム医療機器のページを更新（対面助言調整可能時期の更新）しました。",
+   "title_en": "",
+   "url": "https://pmda.go.jp/review-services/drug-reviews/about-reviews/devices/0048.html",
+   "published": "2026-12-07",
+   "type": "other",
+   "areas": [
+    "device"
+   ],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "審査 New プログラム医療機器のページを更新（講習会資料の英訳公開、職員募集）しました。",
+     "to": "審査 New プログラム医療機器のページを更新（対面助言調整可能時期の更新）しました。"
+    },
+    {
+     "field": "published",
+     "from": "2026-11-24",
+     "to": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/review-services/drug-reviews/review-information/ctp/0018.html",
+   "authority": "PMDA",
+   "title": "審査 New 2026年度 新再生医療等製品の承認品目一覧（2026年11月16日承認分まで）を掲載しました",
+   "title_en": "",
+   "url": "https://pmda.go.jp/review-services/drug-reviews/review-information/ctp/0018.html",
+   "published": "2026-12-07",
+   "type": "approval",
+   "areas": [
+    "cgt"
+   ],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "審査 2026年度 新再生医療等製品の承認品目一覧（2026年7月承認分まで）を掲載しました",
+     "to": "審査 New 2026年度 新再生医療等製品の承認品目一覧（2026年11月16日承認分まで）を掲載しました"
+    },
+    {
+     "field": "published",
+     "from": "2026-08-13",
+     "to": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/english/safety/info-services/drugs/revision-of-precautions/0014.html",
+   "authority": "PMDA",
+   "title": "Revisions of PRECAUTIONS: Midazolam(injectios),etc.posted",
+   "title_en": "",
+   "url": "https://pmda.go.jp/english/safety/info-services/drugs/revision-of-precautions/0014.html",
+   "published": "2026-12-07",
+   "type": "safety",
+   "areas": [],
+   "language": "en",
+   "source": "PMDA/top-all",
+   "changes": [
+    {
+     "field": "title",
+     "from": "Revisions of PRECAUTIONS: Inclisiran sodium,etc.posted",
+     "to": "Revisions of PRECAUTIONS: Midazolam(injectios),etc.posted"
+    },
+    {
+     "field": "published",
+     "from": "2026-10-27",
+     "to": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/english/safety/info-services/drugs/risk-communications/0001.html",
+   "authority": "PMDA",
+   "title": "PMDA Risk Communications: Olmesartan medoxomil,etc. posted",
+   "title_en": "",
+   "url": "https://pmda.go.jp/english/safety/info-services/drugs/risk-communications/0001.html",
+   "published": "2026-12-07",
+   "type": "safety",
+   "areas": [],
+   "language": "en",
+   "source": "PMDA/top-all",
+   "changes": [
+    {
+     "field": "title",
+     "from": "PMDA Risk Communications: Tapinarof,etc. posted",
+     "to": "PMDA Risk Communications: Olmesartan medoxomil,etc. posted"
+    },
+    {
+     "field": "published",
+     "from": "2026-10-27",
+     "to": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/english/review-services/reviews/0009.html",
+   "authority": "PMDA",
+   "title": "SaMD page updated (consultation schedule updated)",
+   "title_en": "",
+   "url": "https://pmda.go.jp/english/review-services/reviews/0009.html",
+   "published": "2026-12-07",
+   "type": "draft",
+   "areas": [
+    "device"
+   ],
+   "language": "en",
+   "source": "PMDA/top-all",
+   "changes": [
+    {
+     "field": "title",
+     "from": "SaMD page updated (English translation of training materials published)",
+     "to": "SaMD page updated (consultation schedule updated)"
+    },
+    {
+     "field": "published",
+     "from": "2026-11-24",
+     "to": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/relief-services/infections/0032.html",
+   "authority": "PMDA",
+   "title": "救済 New 生物由来製品等の一覧を更新しました",
+   "title_en": "",
+   "url": "https://pmda.go.jp/relief-services/infections/0032.html",
+   "published": "2026-12-04",
+   "type": "other",
+   "areas": [
+    "biologic"
+   ],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "救済 生物由来製品等の一覧を更新しました",
+     "to": "救済 New 生物由来製品等の一覧を更新しました"
+    },
+    {
+     "field": "published",
+     "from": "2026-10-07",
+     "to": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/about-pmda/news-release/0105.html",
+   "authority": "PMDA",
+   "title": "その他 New 医療機器WEB申請プラットフォーム（DWAP）の復旧対応状況について（2026年12月4日）",
+   "title_en": "",
+   "url": "https://pmda.go.jp/about-pmda/news-release/0105.html",
+   "published": "2026-12-04",
+   "type": "other",
+   "areas": [
+    "device"
+   ],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "その他 医療機器WEB申請プラットフォーム（DWAP）の運用停止について",
+     "to": "その他 New 医療機器WEB申請プラットフォーム（DWAP）の復旧対応状況について（2026年12月4日）"
+    },
+    {
+     "field": "published",
+     "from": "2026-10-29",
+     "to": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/review-services/drug-reviews/review-information/p-drugs/0028.html",
+   "authority": "PMDA",
+   "title": "審査 New 医薬品の最適使用推進ガイドラインを掲載しました",
+   "title_en": "",
+   "url": "https://pmda.go.jp/review-services/drug-reviews/review-information/p-drugs/0028.html",
+   "published": "2026-12-04",
+   "type": "guideline",
+   "areas": [],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "審査 医薬品の最適使用推進ガイドラインを掲載しました",
+     "to": "審査 New 医薬品の最適使用推進ガイドラインを掲載しました"
+    },
+    {
+     "field": "published",
+     "from": "2026-11-12",
+     "to": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/review-services/drug-reviews/about-reviews/p-drugs/0028.html",
+   "authority": "PMDA",
+   "title": "審査 New 「申請電子データ提出に関する技術情報」を更新しました",
+   "title_en": "",
+   "url": "https://pmda.go.jp/review-services/drug-reviews/about-reviews/p-drugs/0028.html",
+   "published": "2026-12-04",
+   "type": "other",
+   "areas": [],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "審査 「申請電子データ提出に関する技術情報」を更新しました",
+     "to": "審査 New 「申請電子データ提出に関する技術情報」を更新しました"
+    },
+    {
+     "field": "published",
+     "from": "2026-11-09",
+     "to": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/rs-std-jp/standards-development/guidance-guideline/0003.html",
+   "authority": "PMDA",
+   "title": "基準 New 治療抵抗性高血圧症に対する治療薬の開発にあたっての留意事項（Early Consideration）（日本語・英訳版）を掲載しました",
+   "title_en": "",
+   "url": "https://pmda.go.jp/rs-std-jp/standards-development/guidance-guideline/0003.html",
+   "published": "2026-12-04",
+   "type": "other",
+   "areas": [],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "基準 「DNAシークエンサーを使用したコンパニオン診断薬等の同等性評価に関する留意事項（Early Consideration）」について 、及び「治験実施施設で選択された検査で患者組入れが行われ、有効性及び安全性が検証された医薬品のコンパニオン診断薬等の開発にかかる留意事項（Early Consideration）」について（日本語・英訳版）を掲載しました",
+     "to": "基準 New 治療抵抗性高血圧症に対する治療薬の開発にあたっての留意事項（Early Consideration）（日本語・英訳版）を掲載しました"
+    },
+    {
+     "field": "published",
+     "from": "2026-11-19",
+     "to": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/about-pmda/outline/0016.html",
+   "authority": "PMDA",
+   "title": "その他 New 専門委員名簿を更新しました",
+   "title_en": "",
+   "url": "https://pmda.go.jp/about-pmda/outline/0016.html",
+   "published": "2026-12-04",
+   "type": "other",
+   "areas": [],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "その他 専門委員名簿を更新しました",
+     "to": "その他 New 専門委員名簿を更新しました"
+    },
+    {
+     "field": "published",
+     "from": "2026-11-06",
+     "to": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/english/review-services/reviews/0002.html",
+   "authority": "PMDA",
+   "title": "The information of New Drug Review with Electronic Data updated",
+   "title_en": "",
+   "url": "https://pmda.go.jp/english/review-services/reviews/0002.html",
+   "published": "2026-12-04",
+   "type": "other",
+   "areas": [],
+   "language": "en",
+   "source": "PMDA/top-all",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-11-09",
+     "to": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/english/review-services/regulatory-info/0005.html",
+   "authority": "PMDA",
+   "title": "Considerations for the Development of Drugs for Resistant Hypertension (Early Consideration) posted.",
+   "title_en": "",
+   "url": "https://pmda.go.jp/english/review-services/regulatory-info/0005.html",
+   "published": "2026-12-04",
+   "type": "other",
+   "areas": [],
+   "language": "en",
+   "source": "PMDA/top-all",
+   "changes": [
+    {
+     "field": "title",
+     "from": "Points to Consider for Concordance Evaluation of Companion Diagnostics Using DNA Sequencers（Early Consideration）and Points to Consider for the Development of Companion Diagnostics for Drugs with Efficacy and Safety Demonstrated in Clinical Trials in Which Patients Were Enrolled Using Tests Selected by Clinical Trial Sites（Early Consideration） posted.",
+     "to": "Considerations for the Development of Drugs for Resistant Hypertension (Early Consideration) posted."
+    },
+    {
+     "field": "published",
+     "from": "2026-11-19",
+     "to": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/safety/info-services/drugs/calling-attention/recall-info/0002.html",
+   "authority": "PMDA",
+   "title": "安全 New クラスI回収 該当回収品目 照射赤血球液-LR「日赤」、新鮮凍結血漿-LR「日赤」240、他1件",
+   "title_en": "",
+   "url": "https://pmda.go.jp/safety/info-services/drugs/calling-attention/recall-info/0002.html",
+   "published": "2026-12-02",
+   "type": "recall",
+   "areas": [],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "安全 New クラスI回収 該当回収品目 照射赤血球液-LR「日赤」",
+     "to": "安全 New クラスI回収 該当回収品目 照射赤血球液-LR「日赤」、新鮮凍結血漿-LR「日赤」240、他1件"
+    },
+    {
+     "field": "published",
+     "from": "2026-11-27",
+     "to": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/safety/info-services/drugs/0371.html",
+   "authority": "PMDA",
+   "title": "安全 New 「「「医薬品におけるニトロソアミン類の混入リスクに関する自主点検について」に関する質疑応答集（Q&A）について」の一部改正について」等の事務連絡（2件）を掲載しました",
+   "title_en": "",
+   "url": "https://pmda.go.jp/safety/info-services/drugs/0371.html",
+   "published": "2026-12-02",
+   "type": "guideline",
+   "areas": [],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "安全 「ニトロソアミン化合物検出のお知らせ（セルトラリン錠、テルミサルタン錠）」を掲載しました",
+     "to": "安全 New 「「「医薬品におけるニトロソアミン類の混入リスクに関する自主点検について」に関する質疑応答集（Q&A）について」の一部改正について」等の事務連絡（2件）を掲載しました"
+    },
+    {
+     "field": "published",
+     "from": "2026-11-10",
+     "to": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/safety/info-services/drugs/calling-attention/properly-use-alert/0004.html",
+   "authority": "PMDA",
+   "title": "安全 New 「製薬企業からの適正使用等に関するお知らせ」に「柴苓湯による間質性肺炎の早期発見・重症化予防について」を掲載しました",
+   "title_en": "",
+   "url": "https://pmda.go.jp/safety/info-services/drugs/calling-attention/properly-use-alert/0004.html",
+   "published": "2026-12-02",
+   "type": "safety",
+   "areas": [],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "安全 「製薬企業からの適正使用等に関するお知らせ」に「フィブラストスプレー250、同スプレー500の適正使用に関するお願い」を掲載しました",
+     "to": "安全 New 「製薬企業からの適正使用等に関するお知らせ」に「柴苓湯による間質性肺炎の早期発見・重症化予防について」を掲載しました"
+    },
+    {
+     "field": "published",
+     "from": "2026-10-05",
+     "to": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/int-activities/training-center/0005.html",
+   "authority": "PMDA",
+   "title": "国際 New PMDA-ATC オンラインコンテンツを更新しました",
+   "title_en": "",
+   "url": "https://pmda.go.jp/int-activities/training-center/0005.html",
+   "published": "2026-12-01",
+   "type": "other",
+   "areas": [],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "国際 PMDA-ATC ラーニングビデオを更新しました",
+     "to": "国際 New PMDA-ATC オンラインコンテンツを更新しました"
+    },
+    {
+     "field": "published",
+     "from": "2026-11-02",
+     "to": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/review-services/f2f-pre/consultations/0005.html",
+   "authority": "PMDA",
+   "title": "審査 New 1月簡易相談予定表を掲載しました【医薬品等】",
+   "title_en": "",
+   "url": "https://pmda.go.jp/review-services/f2f-pre/consultations/0005.html",
+   "published": "2026-12-01",
+   "type": "other",
+   "areas": [],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "審査 12月簡易相談予定表を掲載しました【医薬品等】",
+     "to": "審査 New 1月簡易相談予定表を掲載しました【医薬品等】"
+    },
+    {
+     "field": "published",
+     "from": "2026-11-02",
+     "to": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/english/int-activities/training-center/0003.html",
+   "authority": "PMDA",
+   "title": "PMDA-ATC Training Materials have been updated",
+   "title_en": "",
+   "url": "https://pmda.go.jp/english/int-activities/training-center/0003.html",
+   "published": "2026-12-01",
+   "type": "other",
+   "areas": [],
+   "language": "en",
+   "source": "PMDA/top-all",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2026-10-01",
+     "to": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/review-services/trials/0016.html",
+   "authority": "PMDA",
+   "title": "審査 人道的見地から実施される治験の情報（医薬品、機器・再生）を更新しました",
+   "title_en": "",
+   "url": "https://pmda.go.jp/review-services/trials/0016.html",
+   "published": "2026-11-30",
+   "type": "other",
+   "areas": [
+    "clinical"
+   ],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "審査 New 人道的見地から実施される治験の情報（医薬品、機器・再生）を更新しました",
+     "to": "審査 人道的見地から実施される治験の情報（医薬品、機器・再生）を更新しました"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/int-activities/int-harmony/ich/0107.html",
+   "authority": "PMDA",
+   "title": "国際 ICH M13A「即放性経口固形製剤の生物学的同等性ガイドライン」が発出されました",
+   "title_en": "",
+   "url": "https://pmda.go.jp/int-activities/int-harmony/ich/0107.html",
+   "published": "2026-11-30",
+   "type": "guideline",
+   "areas": [
+    "biologic"
+   ],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "国際 New ICH M13A「即放性経口固形製剤の生物学的同等性ガイドライン」が発出されました",
+     "to": "国際 ICH M13A「即放性経口固形製剤の生物学的同等性ガイドライン」が発出されました"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/int-activities/training-center/seminar/0001.html",
+   "authority": "PMDA",
+   "title": "国際 PMDA-ATC GMP Inspection Seminar 2026のSummary of Discussionが公開されました。",
+   "title_en": "",
+   "url": "https://pmda.go.jp/int-activities/training-center/seminar/0001.html",
+   "published": "2026-11-30",
+   "type": "other",
+   "areas": [
+    "quality"
+   ],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "国際 New PMDA-ATC GMP Inspection Seminar 2026のSummary of Discussionが公開されました。",
+     "to": "国際 PMDA-ATC GMP Inspection Seminar 2026のSummary of Discussionが公開されました。"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/relief-services/adr-sufferers/0043.html",
+   "authority": "PMDA",
+   "title": "救済 副作用救済給付の決定に関する情報（2026年度9月分）を掲載しました",
+   "title_en": "",
+   "url": "https://pmda.go.jp/relief-services/adr-sufferers/0043.html",
+   "published": "2026-11-30",
+   "type": "safety",
+   "areas": [
+    "pv"
+   ],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "救済 New 副作用救済給付の決定に関する情報（2026年度9月分）を掲載しました",
+     "to": "救済 副作用救済給付の決定に関する情報（2026年度9月分）を掲載しました"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/procurements/public-bidding/general-competition/1713.html",
+   "authority": "PMDA",
+   "title": "調達 一般競争入札公告（共用LAN システム SKYSEA クライアントライセンス保守調達）",
+   "title_en": "",
+   "url": "https://pmda.go.jp/procurements/public-bidding/general-competition/1713.html",
+   "published": "2026-11-27",
+   "type": "circular",
+   "areas": [],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "調達 New 一般競争入札公告（共用LAN システム SKYSEA クライアントライセンス保守調達）",
+     "to": "調達 一般競争入札公告（共用LAN システム SKYSEA クライアントライセンス保守調達）"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/procurements/public-bidding/general-competition/1712.html",
+   "authority": "PMDA",
+   "title": "調達 令和8年度（2028年度） PMDA-ATC Seminar2027に係る海外参加者招へい事業の委託",
+   "title_en": "",
+   "url": "https://pmda.go.jp/procurements/public-bidding/general-competition/1712.html",
+   "published": "2026-11-27",
+   "type": "other",
+   "areas": [],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "調達 New 令和8年度（2028年度） PMDA-ATC Seminar2027に係る海外参加者招へい事業の委託",
+     "to": "調達 令和8年度（2028年度） PMDA-ATC Seminar2027に係る海外参加者招へい事業の委託"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/procurements/contract-info/0002.html",
+   "authority": "PMDA",
+   "title": "調達 契約締結状況について",
+   "title_en": "",
+   "url": "https://pmda.go.jp/procurements/contract-info/0002.html",
+   "published": "2026-11-27",
+   "type": "other",
+   "areas": [],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "調達 New 契約締結状況について",
+     "to": "調達 契約締結状況について"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/about-pmda/news-release/0107.pdf",
+   "authority": "PMDA",
+   "title": "その他 医療従事者からの副反応疑い報告、副作用・感染症・不具合報告及び患者報告のオンライン報告による受付の一時停止について[381KB]（2026年11月27日）",
+   "title_en": "",
+   "url": "https://pmda.go.jp/about-pmda/news-release/0107.pdf",
+   "published": "2026-11-27",
+   "type": "safety",
+   "areas": [
+    "pv"
+   ],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "その他 New 医療従事者からの副反応疑い報告、副作用・感染症・不具合報告及び患者報告のオンライン報告による受付の一時停止について[381KB]（2026年11月27日）",
+     "to": "その他 医療従事者からの副反応疑い報告、副作用・感染症・不具合報告及び患者報告のオンライン報告による受付の一時停止について[381KB]（2026年11月27日）"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/review-services/gmp-qms-gctp/gmp/0023.html",
+   "authority": "PMDA",
+   "title": "審査 GMPラウンドテーブル会議（地方開催：福島）の開催報告を掲載しました",
+   "title_en": "",
+   "url": "https://pmda.go.jp/review-services/gmp-qms-gctp/gmp/0023.html",
+   "published": "2026-11-27",
+   "type": "other",
+   "areas": [
+    "quality"
+   ],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "審査 New GMPラウンドテーブル会議（地方開催：福島）の開催報告を掲載しました",
+     "to": "審査 GMPラウンドテーブル会議（地方開催：福島）の開催報告を掲載しました"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/review-services/drug-reviews/0003.html",
+   "authority": "PMDA",
+   "title": "審査 先駆的医薬品一覧を更新しました",
+   "title_en": "",
+   "url": "https://pmda.go.jp/review-services/drug-reviews/0003.html",
+   "published": "2026-11-26",
+   "type": "other",
+   "areas": [],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "審査 New 先駆的医薬品一覧を更新しました",
+     "to": "審査 先駆的医薬品一覧を更新しました"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/safety/info-services/drugs/adr-info/malfunctions-combination-drugs/0001.html",
+   "authority": "PMDA",
+   "title": "安全 「不具合が疑われる症例報告に関する情報（コンビネーション製品）」に2026年7月分の情報を追加しました",
+   "title_en": "",
+   "url": "https://pmda.go.jp/safety/info-services/drugs/adr-info/malfunctions-combination-drugs/0001.html",
+   "published": "2026-11-25",
+   "type": "safety",
+   "areas": [],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "安全 New 「不具合が疑われる症例報告に関する情報（コンビネーション製品）」に2026年7月分の情報を追加しました",
+     "to": "安全 「不具合が疑われる症例報告に関する情報（コンビネーション製品）」に2026年7月分の情報を追加しました"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/safety/info-services/ctp/0006.html",
+   "authority": "PMDA",
+   "title": "安全 「不具合が疑われる症例報告に関する情報（再生医療等製品）」に2026年7月分の情報を追加しました",
+   "title_en": "",
+   "url": "https://pmda.go.jp/safety/info-services/ctp/0006.html",
+   "published": "2026-11-25",
+   "type": "safety",
+   "areas": [
+    "cgt"
+   ],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "安全 New 「不具合が疑われる症例報告に関する情報（再生医療等製品）」に2026年7月分の情報を追加しました",
+     "to": "安全 「不具合が疑われる症例報告に関する情報（再生医療等製品）」に2026年7月分の情報を追加しました"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/safety/info-services/devices/0090.html",
+   "authority": "PMDA",
+   "title": "安全 「不具合が疑われる症例報告に関する情報（医療機器）」に2026年7月分の情報を追加しました",
+   "title_en": "",
+   "url": "https://pmda.go.jp/safety/info-services/devices/0090.html",
+   "published": "2026-11-25",
+   "type": "safety",
+   "areas": [
+    "device"
+   ],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "安全 New 「不具合が疑われる症例報告に関する情報（医療機器）」に2026年7月分の情報を追加しました",
+     "to": "安全 「不具合が疑われる症例報告に関する情報（医療機器）」に2026年7月分の情報を追加しました"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/review-services/drug-reviews/foreign-mfr/0003.html",
+   "authority": "PMDA",
+   "title": "審査 外国製造業者認定・登録番号を掲載しました",
+   "title_en": "",
+   "url": "https://pmda.go.jp/review-services/drug-reviews/foreign-mfr/0003.html",
+   "published": "2026-11-25",
+   "type": "other",
+   "areas": [],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "審査 New 外国製造業者認定・登録番号を掲載しました",
+     "to": "審査 外国製造業者認定・登録番号を掲載しました"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/recruit/0785.html",
+   "authority": "PMDA",
+   "title": "採用 事務補助員（規格基準作成業務に係る補助業務等（技術系））の募集について",
+   "title_en": "",
+   "url": "https://pmda.go.jp/recruit/0785.html",
+   "published": "2026-11-25",
+   "type": "other",
+   "areas": [],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "採用 Update 事務補助員（規格基準作成業務に係る補助業務等（技術系））の募集について",
+     "to": "採用 事務補助員（規格基準作成業務に係る補助業務等（技術系））の募集について"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/safety/info-services/drugs/calling-attention/safety-info/0166.html",
+   "authority": "PMDA",
+   "title": "安全 医薬品・医療機器等安全性情報 No.434（厚生労働省発行）を掲載しました",
+   "title_en": "",
+   "url": "https://pmda.go.jp/safety/info-services/drugs/calling-attention/safety-info/0166.html",
+   "published": "2026-11-24",
+   "type": "safety",
+   "areas": [
+    "device"
+   ],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "安全 New 医薬品・医療機器等安全性情報 No.434（厚生労働省発行）を掲載しました",
+     "to": "安全 医薬品・医療機器等安全性情報 No.434（厚生労働省発行）を掲載しました"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/review-services/symposia/0213.html",
+   "authority": "PMDA",
+   "title": "審査 イベント 2026年度 医療機器規制と審査の最適化のための協働計画における承認審査等に関する講習会のご案内",
+   "title_en": "",
+   "url": "https://pmda.go.jp/review-services/symposia/0213.html",
+   "published": "2026-11-24",
+   "type": "approval",
+   "areas": [
+    "device"
+   ],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "審査 イベント New 2026年度 医療機器規制と審査の最適化のための協働計画における承認審査等に関する講習会のご案内",
+     "to": "審査 イベント 2026年度 医療機器規制と審査の最適化のための協働計画における承認審査等に関する講習会のご案内"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/review-services/f2f-pre/consultations/0015.html",
+   "authority": "PMDA",
+   "title": "審査 1月の簡易相談実施予定を掲載しました（医療機器等）",
+   "title_en": "",
+   "url": "https://pmda.go.jp/review-services/f2f-pre/consultations/0015.html",
+   "published": "2026-11-24",
+   "type": "other",
+   "areas": [
+    "device"
+   ],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "審査 New 1月の簡易相談実施予定を掲載しました（医療機器等）",
+     "to": "審査 1月の簡易相談実施予定を掲載しました（医療機器等）"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/safety/info-services/drugs/adr-info/suspected-adr/0005.html",
+   "authority": "PMDA",
+   "title": "安全 「副作用が疑われる症例報告に関する情報」に2026年7月分の情報を追加しました",
+   "title_en": "",
+   "url": "https://pmda.go.jp/safety/info-services/drugs/adr-info/suspected-adr/0005.html",
+   "published": "2026-11-24",
+   "type": "safety",
+   "areas": [
+    "pv"
+   ],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "安全 New 「副作用が疑われる症例報告に関する情報」に2026年7月分の情報を追加しました",
+     "to": "安全 「副作用が疑われる症例報告に関する情報」に2026年7月分の情報を追加しました"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/about-pmda/advisory-council-information/review-and-safety/0071.html",
+   "authority": "PMDA",
+   "title": "その他 令和8事業年度第2回審査・安全業務委員会 開催案内を掲載しました",
+   "title_en": "",
+   "url": "https://pmda.go.jp/about-pmda/advisory-council-information/review-and-safety/0071.html",
+   "published": "2026-11-24",
+   "type": "safety",
+   "areas": [],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "その他 New 令和8事業年度第2回審査・安全業務委員会 開催案内を掲載しました",
+     "to": "その他 令和8事業年度第2回審査・安全業務委員会 開催案内を掲載しました"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/review-services/gmp-qms-gctp/gmp/0011.html",
+   "authority": "PMDA",
+   "title": "審査 オレンジレターNo.30を掲載しました。",
+   "title_en": "",
+   "url": "https://pmda.go.jp/review-services/gmp-qms-gctp/gmp/0011.html",
+   "published": "2026-11-24",
+   "type": "other",
+   "areas": [],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "審査 New オレンジレターNo.30を掲載しました。",
+     "to": "審査 オレンジレターNo.30を掲載しました。"
+    }
+   ]
+  },
+  {
+   "id": "pmda:pmda.go.jp/review-services/f2f-pre/strategies/0005.html",
+   "authority": "PMDA",
+   "title": "審査 RS戦略相談に係る相談手数料低額要件適用申請に関するFAQ（2026年（令和8年）11月24日版）を掲載しました。",
+   "title_en": "",
+   "url": "https://pmda.go.jp/review-services/f2f-pre/strategies/0005.html",
+   "published": "2026-11-24",
+   "type": "other",
+   "areas": [],
+   "language": "ja",
+   "source": "PMDA/shinchaku",
+   "changes": [
+    {
+     "field": "title",
+     "from": "審査 New RS戦略相談に係る相談手数料低額要件適用申請に関するFAQ（2026年（令和8年）11月24日版）を掲載しました。",
+     "to": "審査 RS戦略相談に係る相談手数料低額要件適用申請に関するFAQ（2026年（令和8年）11月24日版）を掲載しました。"
+    }
+   ]
+  },
+  {
+   "id": "sfda:sfda.gov.sa/ar/regulations/%D8%A2%D9%84%D9%8A%D8%A9-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D9%84%D9%84%D9%85%D8%B3%D8%AA%D8%AD%D8%B6%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D9%8A%D8%AF%D9%84%D8%A7%D9%86%D9%8A%D8%A9",
+   "authority": "SFDA",
+   "title": "آلية تطبيق الأسعار للمستحضرات الصيدلانية",
+   "title_en": "",
+   "url": "https://sfda.gov.sa/ar/regulations/%D8%A2%D9%84%D9%8A%D8%A9-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D9%84%D9%84%D9%85%D8%B3%D8%AA%D8%AD%D8%B6%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D9%8A%D8%AF%D9%84%D8%A7%D9%86%D9%8A%D8%A9",
+   "published": "2026-11-17",
+   "type": "law",
+   "areas": [],
+   "language": "ar",
+   "source": "SFDA/regulations-ar",
+   "changes": [
+    {
+     "field": "published",
+     "from": "2022-03-06",
+     "to": "2026-11-17"
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "id": "mfds:mfds.go.kr/brd/m_76/down.do?brd_id=ntc0004&data_tp=A&file_seq=1&seq=16402",
+   "authority": "MFDS",
+   "title": "(공고)의약품 등 시험검사기관 현황 목록(2026. 11. 5.).hwpx 미리보기",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_76/down.do?brd_id=ntc0004&data_tp=A&file_seq=1&seq=16402",
+   "published": "2026-11-05",
+   "type": "circular",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_76"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_76/down.do?brd_id=ntc0004&data_tp=A&file_seq=2&seq=16402",
+   "authority": "MFDS",
+   "title": "(공고)의약품 등 시험검사기관 현황 목록(2026. 11. 5.).pdf 미리보기",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_76/down.do?brd_id=ntc0004&data_tp=A&file_seq=2&seq=16402",
+   "published": "2026-11-05",
+   "type": "circular",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_76"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_76/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=16402&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "의약품 등 시험검사기관 지정 현황(2026. 11. 5. 기준)",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_76/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=16402&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-11-05",
+   "type": "circular",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_76"
+  },
+  {
+   "id": "mfds:mfds.go.kr/brd/m_76/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=16404&srchFr=&srchTo=&srchTp=&srchWord=",
+   "authority": "MFDS",
+   "title": "국내 반입차단 대상 원료 성분 지정 공고(식약처 공고 제2026-539호)",
+   "title_en": "",
+   "url": "https://mfds.go.kr/brd/m_76/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=16404&srchFr=&srchTo=&srchTp=&srchWord=",
+   "published": "2026-11-05",
+   "type": "circular",
+   "areas": [],
+   "language": "ko",
+   "source": "MFDS/m_76"
+  }
+ ],
+ "failed": [
+  {
+   "source": "Swissmedic/mitteilungen",
+   "error": "The site answered HTTP 404 (page not found; the address may have changed)."
+  },
+  {
+   "source": "Swissmedic/mitteilungen-fr",
+   "error": "The site answered HTTP 404 (page not found; the address may have changed)."
+  },
+  {
+   "source": "Swissmedic/mitteilungen-en",
+   "error": "The site answered HTTP 404 (page not found; the address may have changed)."
+  },
+  {
+   "source": "CDSCO/circulars",
+   "error": "Could not connect (ETIMEDOUT)."
+  },
+  {
+   "source": "CDSCO/gazette",
+   "error": "Could not connect (ETIMEDOUT)."
+  },
+  {
+   "source": "CDSCO/notices",
+   "error": "Could not connect (ETIMEDOUT)."
+  },
+  {
+   "source": "CDSCO/alerts",
+   "error": "Could not connect (ETIMEDOUT)."
+  }
+ ],
+ "suspect": [
+  {
+   "source": "EMA/whatsnew",
+   "error": "Only 90 items found, under half the usual 346.",
+   "items": 90
+  },
+  {
+   "source": "PMDA/top-all",
+   "error": "Only 13 items found, under half the usual 41.",
+   "items": 13
+  },
+  {
+   "source": "PMDA/reviews",
+   "error": "Only 6 items found, under half the usual 15.",
+   "items": 6
+  }
+ ]
+}
